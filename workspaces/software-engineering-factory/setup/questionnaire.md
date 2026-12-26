@@ -20,15 +20,15 @@ Ask these questions all at once. The user should be able to answer everything in
 - Default: Same as Q1 (the developer)
 - Example: "Fonyam (fonyam@example.com)" or "Tech lead -- see repo CONTRIBUTING.md"
 
-### Q3: How should AI involvement be disclosed in commits and PRs?
+### Q3: How should AI involvement be disclosed in commits, PRs, and implementation records?
 - Placeholder: `{{DEFAULT_AI_DISCLOSURE_STYLE}}`
 - Files: `defaults/person.md`
 - Type: selection
 - Options:
-  - **Trailer** -- a commit trailer such as `Co-authored-by: opencode <agent@example.com>` or `Generated-with: OpenCode`
-  - **Sentence** -- a sentence in the PR description stating AI assistance
-  - **Both** -- trailer in commits and a sentence in the PR description
-  - **None** -- no AI disclosure (not recommended)
+  - **Trailer** -- add a commit trailer such as `Co-authored-by: opencode <agent@example.com>` or `Generated-with: OpenCode`, and repeat the same line in the PR description and implementation record
+  - **Sentence** -- add a short AI disclosure sentence to the commit body, PR description, and implementation record
+  - **Both** -- use both a commit trailer and a sentence in the PR description and implementation record
+  - **None** -- no automatic AI disclosure (not recommended; never claim human authorship or review that did not happen)
 - Default: Trailer
 
 ### Q4: What is your default programming language?
@@ -97,7 +97,7 @@ Ask these questions all at once. The user should be able to answer everything in
 - Type: selection
 - Options: Docker, Podman, None
 - Default: Docker
-- Note: If Docker or Podman is selected, the agent loads `shared/tool-setup/docker-setup.md`. If None, the Docker tool-setup guide is not expected during project setup.
+- Note: If Docker is selected, the agent loads `shared/tool-setup/docker-setup.md`. If Podman is selected, the agent loads `shared/tool-setup/podman-setup.md`. If None is selected, no container runtime guide is expected during project setup.
 
 ### Q13: Where do you host your git repositories?
 - Placeholder: `{{DEFAULT_GIT_HOST}}`

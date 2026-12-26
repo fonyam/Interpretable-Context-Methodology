@@ -41,7 +41,7 @@ Record the plan checkpoint: date, plan summary, and the human decision. Note any
 |------|--------|--------|----|---------|-------|
 | TASK-001 | done | feat/... | [link] | [hash list] | [deviation or none] |
 
-Use the allowed task statuses from `shared/traceability-conventions.md`. Update the task list statuses when tasks are done.
+Use the allowed task-item statuses from `shared/traceability-conventions.md`. The implementation record is the canonical record of task execution status after implementation starts. Do not edit the Stage 03 task list; update the configured tracker mirror when one exists.
 
 ### 4. Verification
 
@@ -66,6 +66,6 @@ Summarize what changed, what to test first, known risks, and any test data neede
 ## Rules
 
 - Record actual commands and outcomes. Do not mark a check as passed unless it was run.
-- Do not edit upstream task or architecture artifacts. Record status and link updates in this record and mirror them in the task list if the workflow allows.
+- Do not edit upstream task or architecture artifacts. Record status and link updates in this record and, when a tracker is configured, in its mirror.
 - Keep PR links and commit hashes in the record and frontmatter external fields.
 - Never include secrets or credentials in the record.

@@ -21,7 +21,7 @@ Deploy a tested release through the required gates, run a smoke check, and produ
 
 ## Process
 
-1. Check the stage condition. If `IS_PROTOTYPE` is true and Deployment was not opted into, skip this stage by default. For a non-prototype run, require a Stage 05 report with status `PASS`. For a prototype that opts into Deployment, plan a smoke check. Stop if the gate is not met.
+1. Check the stage condition. If `IS_PROTOTYPE` is true and Deployment was not opted into, skip this stage by default. For a non-prototype run, require a Stage 05 report with overall result `PASS` (frontmatter status `pass`). For a prototype that opts into Deployment, plan a smoke check. Stop if the gate is not met.
 2. Verify required tools and access. Read the release candidate, test report, and gate checklist.
 3. Prepare the release version and changelog per repo conventions. For production, obtain explicit human approval before deploying and record the approver and time.
 4. Deploy to the configured environments. Run the smoke check and record the result. A prototype deploy must record its smoke check.
@@ -40,7 +40,7 @@ Deploy a tested release through the required gates, run a smoke check, and produ
 
 | Check | Pass Condition |
 |-------|---------------|
-| Gate evidence | Non-prototype cites a Stage 05 report with status `PASS`; prototype cites the smoke check plan |
+| Gate evidence | Non-prototype cites a Stage 05 report with overall result `PASS` (frontmatter status `pass`); prototype cites the smoke check plan |
 | Production approval | Production deploy records explicit human approval name and timestamp before deploy |
 | Smoke check | Smoke check has a result and evidence; prototype deploy records it |
 | Release hygiene | Version, changelog, and commit reference follow repo conventions |

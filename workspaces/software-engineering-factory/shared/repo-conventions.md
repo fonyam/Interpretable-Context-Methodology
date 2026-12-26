@@ -55,7 +55,7 @@ A task is done only when:
 - Linter, formatter, and type checks pass where configured.
 - Docs or changelog entries are updated when behavior or configuration changes.
 - A PR was reviewed and approved by a human.
-- Traceability links are recorded and the task status is updated.
+- Traceability links and task execution status are recorded in the implementation record and tracker mirror when configured.
 
 ## SemVer and Changelog
 
@@ -72,4 +72,11 @@ A task is done only when:
 
 ## AI Disclosure
 
-Disclose AI assistance in commits, pull requests, and implementation records using the style recorded in `defaults/person.md`. The disclosure names the tool or assistant when known and states that a human reviewed the change. Never claim human authorship of unreviewed AI output.
+Follow the style recorded in `defaults/person.md` in commits, pull requests, and implementation records:
+
+- **Trailer:** add the chosen commit trailer, such as `Co-authored-by: opencode <agent@example.com>` or `Generated-with: OpenCode`, to each commit. Put the same line in the PR description and implementation record.
+- **Sentence:** add a short AI disclosure sentence to the commit body, PR description, and implementation record.
+- **Both:** use both a commit trailer and a prose sentence in the PR description and implementation record.
+- **None:** do not add automatic AI disclosure. Still never claim human authorship or review that did not happen.
+
+When used, the disclosure names the tool or assistant when known and states whether a human reviewed the change.

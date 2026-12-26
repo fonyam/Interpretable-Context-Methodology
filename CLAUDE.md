@@ -15,8 +15,10 @@ model-workspace-protocol/
 │   └── templates/                     (blank starting points for new workspaces)
 └── workspaces/
     ├── script-to-animation/           (content idea -> animated video)
+    ├── voice-driven-animation/        (recorded voiceover -> narrated animated video)
     ├── course-deck-production/        (unstructured material -> course PowerPoints)
-    └── workspace-builder/             (builds new MWP workspaces)
+    ├── software-engineering-factory/  (idea -> requirements -> ... -> maintenance)
+    └── workspace-builder/             (builds new ICM workspaces)
 ```
 
 ## Routing
@@ -24,7 +26,9 @@ model-workspace-protocol/
 | You want to... | Go to |
 |-----------------|-------|
 | Create content with script-to-animation | `workspaces/script-to-animation/CLAUDE.md` |
+| Create narrated video from recorded voiceover | `workspaces/voice-driven-animation/CLAUDE.md` |
 | Build course slide decks from source material | `workspaces/course-deck-production/CLAUDE.md` |
+| Build and maintain a software project end to end | `workspaces/software-engineering-factory/CLAUDE.md` |
 | Build a new workspace for any domain | `workspaces/workspace-builder/CLAUDE.md` |
 | Read the full MWP specification | `_core/CONVENTIONS.md` |
 | Understand the placeholder system | `_core/placeholder-syntax.md` |

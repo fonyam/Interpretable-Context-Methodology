@@ -7,6 +7,7 @@ Baseline setup guides for tools used by every project in this workspace. Stack-s
 | Tool | Guide | Why It Is Needed |
 |------|-------|------------------|
 | Docker | `docker-setup.md` | Container runtime for local builds, tests, and parity with deployment |
+| Podman | `podman-setup.md` | Rootless container runtime alternative for local builds, tests, and parity with deployment |
 | Git and GitHub CLI | `github-setup.md` | Repository, branches, commits, pull requests, and tracker or issue access on GitHub |
 | VS Code | `vscode-setup.md` | Primary human editing and diff review surface |
 | OpenCode | `opencode-setup.md` | Agent CLI that runs this workspace |

@@ -168,7 +168,9 @@ Each stage produces an output file. You can edit that file before moving on. The
 | Workspace | What it does | Stages |
 |-----------|-------------|--------|
 | [script-to-animation](workspaces/script-to-animation/) | Content idea through script writing, animation spec, and Remotion code | 3 |
+| [voice-driven-animation](workspaces/voice-driven-animation/) | Narrated explainer videos where the recorded voiceover drives timing and Remotion scenes | 5 |
 | [course-deck-production](workspaces/course-deck-production/) | Unstructured material (PDFs, papers, notes) into polished PowerPoint slide decks | 5 |
+| [software-engineering-factory](workspaces/software-engineering-factory/) | Idea through requirements, architecture, tasks, implementation, testing, deployment, and maintenance | 7 |
 | [workspace-builder](workspaces/workspace-builder/) | Build a new ICM workspace for any domain | 5 |
 
 ## Build Your Own Workspace

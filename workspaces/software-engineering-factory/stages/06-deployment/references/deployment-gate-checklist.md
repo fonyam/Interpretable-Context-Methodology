@@ -8,7 +8,7 @@ Run every item before deploying. Record pass or fail with evidence in the deploy
 |-----------|-------------------|
 | `IS_PROTOTYPE` true, Deployment not opted in | Stop. Do not deploy. |
 | `IS_PROTOTYPE` true, Deployment opted in | Smoke check plan and recorded smoke check after deploy |
-| `IS_PROTOTYPE` false | Stage 05 test report exists and status is `PASS` |
+| `IS_PROTOTYPE` false | Stage 05 test report exists, frontmatter status is `pass`, and overall result is `PASS` |
 
 ## 2. Tool and Access Check
 

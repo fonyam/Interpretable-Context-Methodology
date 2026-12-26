@@ -25,7 +25,7 @@ Per-run gates and flow rules shared by all stages. Run flags are conditional fla
 | 03 Tasks | Always runs |
 | 04 Implementation | Always runs |
 | 05 Testing | Optional when `IS_PROTOTYPE` is true; skipped by default |
-| 06 Deployment | Optional when `IS_PROTOTYPE` is true. Non-prototype requires a Stage 05 report with status `PASS`. Prototype deploy requires a recorded smoke check. Production deploy requires explicit human approval |
+| 06 Deployment | Optional when `IS_PROTOTYPE` is true. Non-prototype requires a Stage 05 report with overall result `PASS` (frontmatter status `pass`). Prototype deploy requires a recorded smoke check. Production deploy requires explicit human approval |
 | 07 Maintenance and Support | Runs only when `IS_DEPLOYED` is true |
 
 ## Checkpoint Meanings
@@ -39,7 +39,7 @@ Stage 04 uses its own checkpoints: implementation plan before coding, and PR rev
 
 ## Gates and Loops
 
-- **Deployment gate:** a non-prototype cannot deploy without a Stage 05 test report whose status is `PASS`.
+- **Deployment gate:** a non-prototype cannot deploy without a Stage 05 test report with overall result `PASS` and frontmatter status `pass`.
 - **Prototype gate:** a prototype that opts into Deployment must record a smoke check in its deployment record.
 - **Test failures:** low severity or complexity means the agent fixes the issue and reruns tests within the Stage 05 loop. High severity or complexity means human escalation.
 - **Maintenance to backlog:** bugs and feature requests go to the tracker or are listed by ID in the maintenance log. Stage 03 reads them in a later run as alternate input; Stage 07 never references Stage 03 files.

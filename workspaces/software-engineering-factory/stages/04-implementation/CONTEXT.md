@@ -27,7 +27,7 @@ Implement the task list through branches, pull requests, and two human checkpoin
 3. Implement tasks on branches following coding, repo, and security conventions. Run local checks and tests as you go. Use the prototype skill only when the human requests a throwaway exploration.
 4. When defects appear, diagnose with the debugging skill and apply the escalation policy. Fix autonomously only when criteria are met and within loop limits. Otherwise escalate with the escalation package. Record each attempt.
 5. **[Checkpoint: review before merge]** Present the PR diff and review findings using the PR review checklist. The human approves the merge or requests changes. Merge only after human approval.
-6. Record repository, branches, PRs, task IDs, deviations, and AI disclosure in the implementation record. Update task status and trace links.
+6. Record repository, branches, PRs, task IDs, deviations, task execution status, test links, and AI disclosure in the implementation record. Update the configured tracker mirror when one exists. Do not edit the Stage 03 task list.
 7. Run the audit. If any check fails, revise before saving.
 8. Save `output/[slug]-implementation-record.md`.
 

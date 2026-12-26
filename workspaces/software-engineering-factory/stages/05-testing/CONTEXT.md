@@ -1,6 +1,6 @@
 # Stage 05: Testing
 
-Verify the implementation against tasks and requirements, review runtime behavior, and produce a test report with a clear PASS or FAIL status.
+Verify the implementation against tasks and requirements, review runtime behavior, and produce a test report with a clear PASS or FAIL result.
 
 ## Inputs
 
@@ -25,7 +25,7 @@ Verify the implementation against tasks and requirements, review runtime behavio
 2. Verify required tools and access. Read the task list and implementation record.
 3. Derive tests from task done criteria, requirements, and the changes. Assign `TEST` IDs. Run unit, integration, end-to-end, and security checks as applicable. Use AppMap skills to record runtime behavior, compare gold traces, and review behavior, security, SQL, and HTTP risks and coverage gaps.
 4. On failure: low severity or complexity means fix the issue and rerun tests within this stage's loop, respecting loop limits. High severity or complexity means escalate with the escalation package. Record fixes, attempts, and escalations.
-5. Set report status to `PASS` or `FAIL`. Any unresolved failure means `FAIL`. A non-prototype cannot deploy without `PASS`.
+5. Set the overall result to `PASS` or `FAIL` and frontmatter status to `pass` or `fail`. Any unresolved failure means `FAIL` and frontmatter status `fail`. A non-prototype cannot deploy without `PASS` (frontmatter status `pass`).
 6. **[Checkpoint]** Present the test report for approve, revise, or skip.
 7. Run the audit. If any check fails, revise before saving.
 8. Save `output/[slug]-test-report.md`.
@@ -43,7 +43,7 @@ Verify the implementation against tasks and requirements, review runtime behavio
 | Task coverage | Every `TASK` has at least one linked `TEST` or a documented reason it needs no test |
 | Traceability | Every `TEST` has an ID, task or requirement link, result, and evidence |
 | Failure handling | Every failure is resolved, linked to a fix, or escalated with an escalation package |
-| Status accuracy | `PASS` only when all required tests pass and no S1 or S2 issue remains unresolved |
+| Status accuracy | Overall result is `PASS` (frontmatter status `pass`) only when all required tests pass and no S1 or S2 issue remains unresolved |
 | Behavior review | AppMap or equivalent runtime review findings and coverage gaps are recorded, or marked not applicable with a reason |
 | Evidence hygiene | No secrets, credentials, or personal data appear in evidence or attachments |
 
@@ -51,4 +51,4 @@ Verify the implementation against tasks and requirements, review runtime behavio
 
 | Artifact | Location | Format |
 |----------|----------|--------|
-| Test report | `output/[slug]-test-report.md` | Per `references/test-report-format.md`, with `TEST` IDs, coverage, findings, and `PASS` or `FAIL` status |
+| Test report | `output/[slug]-test-report.md` | Per `references/test-report-format.md`, with `TEST` IDs, coverage, findings, overall `PASS` or `FAIL` result, and lowercase frontmatter status |

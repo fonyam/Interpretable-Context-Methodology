@@ -19,13 +19,13 @@ external:
 ---
 ```
 
-Status values: `draft`, `in-review`, `pass`, `fail`, `superseded`.
+Status values: `draft`, `in-review`, `pass`, `fail`, `superseded`. Frontmatter status uses lowercase; the Summary uses uppercase `PASS` or `FAIL` for the overall result.
 
 ## Body Sections
 
 ### 1. Summary
 
-State the tested scope, commit or branch, and overall status: `PASS` or `FAIL`. Add one paragraph on the main risks and evidence.
+State the tested scope, commit or branch, and overall result: `PASS` or `FAIL`. Add one paragraph on the main risks and evidence.
 
 ### 2. Environment
 
@@ -63,11 +63,11 @@ Record AppMap recordings, gold trace comparisons, behavior changes, security or 
 
 ### 7. Release Recommendation
 
-State `ready for deployment` or `not ready`. List blocking issues, required human decisions, and any conditions for deployment. A non-prototype run needs status `PASS` to pass the Stage 06 gate.
+State `ready for deployment` or `not ready`. List blocking issues, required human decisions, and any conditions for deployment. A non-prototype run needs overall result `PASS` (frontmatter status `pass`) to pass the Stage 06 gate.
 
 ## Rules
 
-- Do not mark the report `PASS` while any required test fails or any S1 or S2 issue is open.
+- Do not mark the overall result `PASS` or set frontmatter status to `pass` while any required test fails or any S1 or S2 issue is open.
 - Every `TEST` ID links to at least one `TASK` or `REQ`.
 - Record actual commands and observed output. Do not claim a test ran if it did not.
 - Do not include secrets, tokens, or personal data in evidence. Redact logs and screenshots.

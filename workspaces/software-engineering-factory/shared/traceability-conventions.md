@@ -60,14 +60,21 @@ ADRs use their `ADR` ID as `id`. Documents that contain many IDs use the artifac
 
 ## Status Lifecycle
 
-| Artifact | Allowed Statuses |
-|----------|------------------|
+| Artifact or item | Allowed Statuses |
+|------------------|------------------|
 | Requirements | draft, in-review, approved, superseded |
-| Architecture and ADR | draft, in-review, approved, superseded |
-| Task | todo, in-progress, blocked, in-review, done, dropped |
+| Architecture document | draft, in-review, approved, superseded |
+| ADR | proposed, accepted, rejected, deprecated, superseded |
+| Task list | draft, in-review, approved, superseded |
+| Task item | todo, in-progress, blocked, in-review, done, dropped |
+| Implementation record | draft, in-review, approved, superseded |
 | Test report | draft, in-review, pass, fail, superseded |
 | Deployment record | draft, in-review, deployed, failed, rolled-back |
+| Maintenance log | draft, in-review, active, archived |
 | Maintenance item | open, triaged, in-progress, monitoring, resolved, closed |
+
+- Test report frontmatter uses lowercase `pass` or `fail`; the report Summary uses uppercase `PASS` or `FAIL` for the overall result.
+- After Stage 03 saves the task list, downstream stages do not edit it. The implementation record is canonical for task execution status and links after implementation starts; update the tracker mirror when one is configured.
 
 Update `updated` whenever status changes.
 

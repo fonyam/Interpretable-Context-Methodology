@@ -30,7 +30,7 @@ State version, commit, release notes link, and target environments. Note whether
 
 ### 2. Gate Evidence
 
-Record the checklist outcome with evidence. Cite the Stage 05 report ID and `PASS` status for non-prototype runs, or the smoke check plan for prototype runs. Note any stop-condition check.
+Record the checklist outcome with evidence. Cite the Stage 05 report ID, overall result `PASS`, and frontmatter status `pass` for non-prototype runs, or the smoke check plan for prototype runs. Note any stop-condition check.
 
 ### 3. Approvals
 
