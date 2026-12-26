@@ -29,7 +29,7 @@ Each stage folder has `CONTEXT.md`, `output/`, and `references/`. Outputs are th
 | Keyword | Action |
 |---------|--------|
 | `setup` | Run the onboarding questionnaire and replace all default placeholders. |
-| `status` | Scan `stages/*/output/`. Show each stage as COMPLETE if its output folder has files other than `.gitkeep`, otherwise PENDING. |
+| `status` | Scan `stages/*/output/` recursively. Ignore `.gitkeep` files and empty folders. Show each stage as COMPLETE if it contains any other file, otherwise PENDING. |
 
 ## Routing
 

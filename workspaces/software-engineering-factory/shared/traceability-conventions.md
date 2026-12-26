@@ -63,6 +63,7 @@ ADRs use their `ADR` ID as `id`. Documents that contain many IDs use the artifac
 | Artifact or item | Allowed Statuses |
 |------------------|------------------|
 | Requirements | draft, in-review, approved, superseded |
+| Tool setup guide | draft, approved, superseded |
 | Architecture document | draft, in-review, approved, superseded |
 | ADR | proposed, accepted, rejected, deprecated, superseded |
 | Task list | draft, in-review, approved, superseded |

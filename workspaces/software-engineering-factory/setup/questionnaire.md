@@ -105,6 +105,7 @@ Ask these questions all at once. The user should be able to answer everything in
 - Type: selection
 - Options: GitHub, GitLab, Bitbucket, Local only
 - Default: GitHub
+- Note: This host must work with the Q14 task tracker and Q18 CI/CD platform. Recommended combinations: GitHub + GitHub Issues + GitHub Actions; GitLab + GitLab Issues + GitLab CI; Local only + Local markdown only + None -- manual deploys. For any other combination, confirm each service can access the repository.
 
 ### Q14: What task tracker do you use?
 - Placeholder: `{{DEFAULT_TASK_TRACKER}}`
@@ -112,6 +113,7 @@ Ask these questions all at once. The user should be able to answer everything in
 - Type: selection
 - Options: GitHub Issues, GitLab Issues, Linear, Jira, Local markdown only
 - Default: GitHub Issues
+- Note: If the tracker is not native to the Q13 host, confirm the user can access it. Otherwise choose a compatible tracker or Local markdown only.
 
 ### Q15: What observability tool do you use (if any)?
 - Placeholder: `{{DEFAULT_OBSERVABILITY_TOOL}}`
@@ -119,6 +121,7 @@ Ask these questions all at once. The user should be able to answer everything in
 - Type: free text
 - Default: None -- logs only
 - Example: "Sentry", "Grafana + Prometheus", "Datadog", "OpenTelemetry collector"
+- Note: If "None -- logs only" is selected, Stage 07 uses application logs, CI output, deployment checks, and user reports, and records any missing signals as a monitoring gap.
 
 ### Q16: How do you manage secrets?
 - Placeholder: `{{DEFAULT_SECRET_MANAGER}}`
@@ -140,6 +143,7 @@ Ask these questions all at once. The user should be able to answer everything in
 - Type: free text
 - Default: GitHub Actions
 - Example: "GitLab CI", "CircleCI", "Jenkins", "None -- manual deploys"
+- Note: GitHub Actions requires GitHub; GitLab CI requires GitLab. For another host, choose None -- manual deploys or a CI service the user confirms can access the repository. Local only usually uses None -- manual deploys.
 
 ### Q19: What deployment environments do you normally use?
 - Placeholder: `{{DEFAULT_DEPLOY_ENVIRONMENTS}}`
@@ -152,7 +156,9 @@ Ask these questions all at once. The user should be able to answer everything in
 
 ## After Onboarding
 
-Replace all placeholders across `defaults/person.md`, `defaults/stack.md`, and `defaults/workflow.md`. Then scan the entire workspace for any remaining `{{` patterns and ask for anything missing.
+Replace all placeholders in `defaults/person.md`, `defaults/stack.md`, and `defaults/workflow.md`. Then verify that no unresolved placeholder remains in those three files.
+
+Do not scan for placeholder syntax in `setup/questionnaire.md` or bundled code under `skills/`. The questionnaire lists the placeholder names as questions, and scripts can use double braces as ordinary code syntax.
 
 Tell the user:
 

@@ -16,7 +16,7 @@ downstream: [INC IDs, backlog item IDs]
 source: [deployment record path]
 external:
   tracker: [backlog item IDs or URLs]
-  observability: [dashboard or incident links]
+  observability: [dashboard or incident links, or none]
 ---
 ```
 
@@ -26,7 +26,7 @@ Status values: `draft`, `in-review`, `active`, `archived`.
 
 ### 1. Monitoring Window and Sources
 
-State the review window, observable systems checked, and any signals not available.
+State the review window, observable sources checked, and any signals not available. When no observability tool is configured, list the application logs, CI output, deployment checks, or user reports used and record the missing signals as a monitoring gap.
 
 ### 2. Incidents and Requests
 
