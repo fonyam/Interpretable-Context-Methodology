@@ -1,0 +1,95 @@
+# Gold-traces manifest — gold_traces/manifest.yaml (managed by the appmap-gold-traces skill).
+#
+# One file describes the whole gold set for this project (or package): HOW to
+# record (commands) and WHAT to record (entries). Paths are NOT configured —
+# they are derived from the layout: the record/appmap commands run from this
+# file's parent directory, and recordings are read from where the nearest-ancestor
+# appmap.yml puts them (its directory + its appmap_dir). So place gold_traces
+# inside the directory you want commands to run from, within an AppMap project.
+#
+# Standard YAML (read with js-yaml): comments anywhere, flow lists, anchors all
+# work. Quote a value that starts with a special character or contains ": ".
+
+schema_version: 2
+
+commands:
+  # Name the test framework and the engine builds the record command itself. It
+  # knows how each framework names one test and how it names several, so the
+  # whole gold set is recorded in as few runs as the framework allows.
+  #
+  #   framework   pytest | unittest | rspec | minitest | rails-test |
+  #               jest | vitest | mocha | maven | gradle
+  #   runner      optional; replaces the launcher (the part before the test
+  #               selectors). Unset, the engine detects it: a Python .venv/venv
+  #               (both tools by path), uv/poetry/pipenv lock files, a Maven or
+  #               Gradle wrapper. Set it for a profile, a workspace flag, a
+  #               wrapper the engine does not know, ...
+  #   args        optional; flags appended after the test selectors.
+  #   batch_size  optional; most tests per run. Leave unset: the engine already
+  #               splits runs that would exceed this machine's command-line
+  #               limit. Set it only to keep runs small on purpose.
+  #
+  # Defaults and what test_name means for each framework: run
+  #   node "<skill>/assets/manage.mjs" --help
+  # and preview the exact commands for this manifest with
+  #   node "<skill>/assets/manage.mjs" plan --dir gold_traces
+  #
+  # Examples (pick one, delete the rest):
+  #
+  #   framework: pytest
+  #   args: -q
+  #
+  #   framework: rspec
+  #
+  #   framework: jest
+  #   runner: npx appmap-node yarn jest
+  #
+  #   framework: maven
+  #   runner: ./mvnw -Pintegration com.appland:appmap-maven-plugin:prepare-agent test
+  framework: pytest
+  args: -q
+
+  # For a runner the engine does not know, give a full shell template instead of
+  # `framework`. It is run once per test with {test_file} and {test_name}
+  # substituted, and it cannot choose where the recording lands — the recorder
+  # decides that, under appmap_dir. `framework` and `record` are exclusive.
+  #
+  #   record: "bundle exec cucumber {test_file} --name {test_name}"
+
+  # Extra environment variables for the record command (optional).
+  record_env:
+    APPMAP_DISPLAY_PARAMS: "true"
+
+  # The AppMap CLI the engine runs. Leave this UNSET to
+  # auto-discover the binary — the IDE extensions' ~/.appmap/bin/appmap if present,
+  # otherwise `appmap` on PATH (the usual CI setup). Set it only in unusual cases to
+  # override, e.g. a path to a specific, custom build of the CLI.
+  # appmap_cli: appmap
+
+# Optional. Values `appmap sanitize` keeps verbatim in blessed baselines (exact
+# whole-value match). Small public vocabularies only — enum state/role names, never
+# anything that could identify a person or authenticate a request. Example:
+# allow_values:
+#   - active
+#   - pending
+
+# The curated recordings that form the behavior baseline. Each entry:
+#   feature      functional area name (used to group entries)
+#   test_file    the test file, relative to this file's parent dir (where the
+#                record command runs)
+#   test_name    the test to run, in the form the framework expects — see
+#                `manage.mjs --help` for what each framework wants here
+#   appmap_path  recording path relative to the project's appmap_dir — get it
+#                from the engine's `discover` command; don't guess it
+#   summary      short human context for what the trace demonstrates
+#
+# What a trace covers is read from the recording itself, so there is nothing
+# else to declare. Curation: one deterministic, lean recording per release-
+# critical subsystem, added only when `discover` shows it runs something no
+# committed trace runs. Reuse an existing test before writing one.
+entries:
+  - feature: auth
+    test_file: tests/test_auth.py
+    test_name: test_login_verifies_token_and_mints_session
+    appmap_path: pytest/test_login_verifies_token_and_mints_session.appmap.json
+    summary: Full auth happy path from token verification through session minting.
