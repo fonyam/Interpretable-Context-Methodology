@@ -1,0 +1,50 @@
+# Assess
+
+Diagnose the client's AI adoption gap and barriers.
+
+## Inputs
+
+| Source | File/Location | Section/Scope | Why |
+|--------|--------------|---------------|-----|
+| Client context | `../../client-context/client-profile.md` | Full file | Client identity, scope, tools, stakeholders |
+| Client materials | Engagement folder | Process docs, tool stack, org chart, data sources, existing AI usage | Diagnose the adoption gap |
+| Client | Discovery-call notes | Full file (partial mode only) | Trigger Preliminary Adoption Snapshot |
+| Previous run | `output/preliminary-adoption-snapshot.md` | Full file (full mode, where available) | Carry forward hypotheses into full assessment |
+| Reference | `references/assessment-interview-guide.md` | Full file | Conduct interviews |
+| Reference | `references/scoring-rubric.md` | Full file | Score readiness |
+| Reference | `references/compliance-baseline.md` | Full file | Capture compliance constraints |
+| Reference | `references/preliminary-snapshot-format.md` | Full file | Format the partial output |
+| Reference | `../../shared/industry-playbook/<industry>.md` | "Adoption Barriers" and "Regulatory and Compliance Constraints" sections | Industry barriers and controls |
+| Reference | `../../shared/methodology-quality-standards/adoption-gap-readiness-report-template.md` | Full file | Report structure |
+| Tool setup | `../../shared/setup-guides/document-conversion-setup.md` | Full file | Convert client documents when needed |
+
+## Process
+
+1. Determine mode: partial (pre-signing, discovered by discovery call) or full (post-signing).
+2. Load the selected industry playbook file and, for regulated industries, applicable compliance controls.
+3. Gather client inputs through document review, interviews, and tool and data inventory.
+4. Partial mode: form barrier hypotheses, likely opportunity areas, industry context, and estimated scope; write the Preliminary Adoption Snapshot and stop.
+5. Full mode: establish the adoption baseline and metrics, diagnose barriers against the industry barrier taxonomy, inventory process, tool, and data, capture compliance constraints, score readiness, and prioritize opportunities.
+6. Run the audit, then write the Adoption Gap & Readiness Report to `output/`.
+
+## Checkpoints
+
+| After Step | Agent Presents | Human Decides |
+|------------|---------------|---------------|
+| 5 | Draft barrier diagnosis, readiness scores, prioritized opportunities | Confirm diagnosis and priority order before writing final report |
+
+## Audit
+
+| Check | Pass Condition |
+|-------|---------------|
+| Evidence trace | Every barrier and metric cites a client source or interview |
+| Taxonomy mapping | Every diagnosed barrier maps to an entry in the industry barrier taxonomy |
+| Compliance coverage | Regulated industries have applicable controls listed |
+| Placeholder resolution | No unresolved client placeholder remains in the output |
+
+## Outputs
+
+| Artifact | Location | Format |
+|----------|----------|--------|
+| Preliminary Adoption Snapshot (conditional, partial mode) | `output/preliminary-adoption-snapshot.md` | Markdown: barrier hypotheses, opportunity areas, industry context, estimated scope |
+| Adoption Gap & Readiness Report (required, full mode) | `output/adoption-gap-readiness-report.md` | Markdown: baseline metrics, barrier diagnosis, inventory, compliance constraints, readiness scorecard, prioritized opportunities |

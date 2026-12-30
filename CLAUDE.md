@@ -18,6 +18,7 @@ model-workspace-protocol/
     ├── voice-driven-animation/        (recorded voiceover -> narrated animated video)
     ├── course-deck-production/        (unstructured material -> course PowerPoints)
     ├── software-engineering-factory/  (idea -> requirements -> ... -> maintenance)
+    ├── ai-adoption-playbook/          (client AI adoption gap -> workflow playbook)
     └── workspace-builder/             (builds new ICM workspaces)
 ```
 
@@ -29,6 +30,7 @@ model-workspace-protocol/
 | Create narrated video from recorded voiceover | `workspaces/voice-driven-animation/CLAUDE.md` |
 | Build course slide decks from source material | `workspaces/course-deck-production/CLAUDE.md` |
 | Build and maintain a software project end to end | `workspaces/software-engineering-factory/CLAUDE.md` |
+| Close a client's AI adoption gap from assessment to handoff | `workspaces/ai-adoption-playbook/CLAUDE.md` |
 | Build a new workspace for any domain | `workspaces/workspace-builder/CLAUDE.md` |
 | Read the full MWP specification | `_core/CONVENTIONS.md` |
 | Understand the placeholder system | `_core/placeholder-syntax.md` |
