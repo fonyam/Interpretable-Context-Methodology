@@ -1,0 +1,18 @@
+# Per-client working copies and intake materials (never commit client data)
+engagements/
+engagement-intake/materials/*
+!engagement-intake/materials/.gitkeep
+
+# Stage outputs (per-run artifacts)
+**/stages/*/output/**
+!**/stages/*/output/**/
+!**/stages/*/output/**/.gitkeep
+
+# Secrets and local settings
+.env
+.env.*
+*.key
+*.pem
+secrets/
+.claude/
+.vscode/settings.json

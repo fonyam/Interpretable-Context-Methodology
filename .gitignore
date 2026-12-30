@@ -32,3 +32,6 @@ desktop.ini
 
 # Cloned reference repos (local only)
 *-ref/
+
+# Per-client AI adoption engagement copies (local only)
+workspaces/ai-adoption-playbook/engagements/

@@ -1,6 +1,8 @@
 # Industry Playbook: Finance
 
 Status: researched (2026-12-30)
+Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -36,26 +38,26 @@ Regulated industry: yes. Financial services is subject to prudential, conduct, s
 
 ## Benchmarks and Metrics
 
-- **U.S. Census BTOS (Dec 2026).** 36.5% of finance and insurance businesses used AI, up from 29.4% a year earlier and above the 24.7% all-business rate; securities and investment firms lead at 46.2%, insurers are 33.3%, and lenders are 25.5%.
-- **NVIDIA State of AI in Financial Services (2026).** 65% of respondents say their organization is actively using AI, up from 45% in 2024; 61% use or assess generative AI and 42% use or assess agentic AI.
-- **CCAF Global AI in Financial Services (2026).** 81% of surveyed financial services firms are adopting AI at some level, 40% report advanced adoption, and only 14% see AI as transformational to strategy and competitive advantage.
-- **Bank of England and FCA (2026).** 86% of UK financial services respondents report using AI, up from 75% in 2024; generative AI accounted for 56% of reported AI systems.
+- **U.S. Census BTOS (as of 2026-12).** 36.5% of finance and insurance businesses used AI, up from 29.4% a year earlier and above the 24.7% all-business rate; securities and investment firms lead at 46.2%, insurers are 33.3%, and lenders are 25.5%.
+- **NVIDIA State of AI in Financial Services (as of 2026).** 65% of respondents say their organization is actively using AI, up from 45% in 2024; 61% use or assess generative AI and 42% use or assess agentic AI.
+- **CCAF Global AI in Financial Services (as of 2026).** 81% of surveyed financial services firms are adopting AI at some level, 40% report advanced adoption, and only 14% see AI as transformational to strategy and competitive advantage.
+- **Bank of England and FCA (as of 2026).** 86% of UK financial services respondents report using AI, up from 75% in 2024; generative AI accounted for 56% of reported AI systems.
 
 ## Sources
 
-- 2026 Global AI in Financial Services Report, Cambridge Centre for Alternative Finance, https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report (accessed 2026-12-30)
-- State of AI in Financial Services: 2026 Trends, NVIDIA, https://www.nvidia.com/en-us/industries/finance/ai-financial-services-report (accessed 2026-12-30)
-- Artificial intelligence in UK financial services - 2026, Bank of England, https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026 (accessed 2026-12-30)
-- Gartner Survey Shows Finance AI Adoption Remains Steady in 2025, Gartner, https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025 (accessed 2026-12-30)
-- IIF-EY Global Annual Survey Report on AI Use in Financial Services, Institute of International Finance and EY, https://www.iif.com/LinkClick.aspx?fileticket=VMyegdmOAIeYa1Qv6kZ5Ew%3D%3D&portalid=0 (accessed 2026-12-30)
-- Large Firm AI Readiness Survey, Securities and Futures Commission (Hong Kong), https://www.sfc.hk/-/media/EN/files/COM/Reports-and-surveys/SFC_LargeFirmAIReadinessSurvey_02112026_EN.pdf (accessed 2026-12-30)
-- GenAI: Continuing and Emerging Trends, 2026 FINRA Annual Regulatory Oversight Report, FINRA, https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/gen-ai (accessed 2026-12-30)
-- SR 26-2: Revised Guidance on Model Risk Management, Federal Reserve Board, https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm (accessed 2026-12-30)
-- Conflicts of Interest Associated with the Use of Predictive Data Analytics, U.S. Securities and Exchange Commission, https://www.sec.gov/rules-regulations/2025/06/s7-12-23 (accessed 2026-12-30)
-- Are there restrictions on the use of automated decision-making?, European Commission, https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals/are-there-restrictions-use-automated-decision-making_en (accessed 2026-12-30)
-- AI Act Annex III, EU AI Act Service Desk, https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3 (accessed 2026-12-30)
-- Case study: AI-powered commercial loan document review, EY, https://www.ey.com/en_us/insights/banking-capital-markets/case-study-ai-powered-commercial-loan-document-review (accessed 2026-12-30)
-- Societe Generale automates KYC document checks with AI, case-studies.ai, https://case-studies.ai/case-studies/process-automation/PA-209-kyc-document-checks-societe-generale (accessed 2026-12-30)
-- RAKBANK customer story, Microsoft, https://www.microsoft.com/en/customers/story/24080-rakbank-azure-open-ai-service (accessed 2026-12-30)
-- Business Trends and Outlook Survey, U.S. Census Bureau, https://www.census.gov/hfp/btos/data_downloads (accessed 2026-12-30)
-- How many finance and insurance firms use AI? 2026 numbers, BuildWithTrend, https://buildwithtrend.com/articles/ai-use-finance-insurance (accessed 2026-12-30)
+- [P] 2026 Global AI in Financial Services Report, Cambridge Centre for Alternative Finance, https://www.jbs.cam.ac.uk/faculty-research/centres/alternative-finance/publications/2026-global-ai-in-financial-services-report (accessed 2026-12-30)
+- [P] State of AI in Financial Services: 2026 Trends, NVIDIA, https://www.nvidia.com/en-us/industries/finance/ai-financial-services-report (accessed 2026-12-30)
+- [P] Artificial intelligence in UK financial services - 2026, Bank of England, https://www.bankofengland.co.uk/report/2026/artificial-intelligence-in-uk-financial-services-2026 (accessed 2026-12-30)
+- [P] Gartner Survey Shows Finance AI Adoption Remains Steady in 2025, Gartner, https://www.gartner.com/en/newsroom/press-releases/2025-11-18-gartner-survey-shows-finance-ai-adoption-remains-steady-in-2025 (accessed 2026-12-30)
+- [P] IIF-EY Global Annual Survey Report on AI Use in Financial Services, Institute of International Finance and EY, https://www.iif.com/LinkClick.aspx?fileticket=VMyegdmOAIeYa1Qv6kZ5Ew%3D%3D&portalid=0 (accessed 2026-12-30)
+- [P] Large Firm AI Readiness Survey, Securities and Futures Commission (Hong Kong), https://www.sfc.hk/-/media/EN/files/COM/Reports-and-surveys/SFC_LargeFirmAIReadinessSurvey_02112026_EN.pdf (accessed 2026-12-30)
+- [P] GenAI: Continuing and Emerging Trends, 2026 FINRA Annual Regulatory Oversight Report, FINRA, https://www.finra.org/rules-guidance/guidance/reports/2026-finra-annual-regulatory-oversight-report/gen-ai (accessed 2026-12-30)
+- [P] SR 26-2: Revised Guidance on Model Risk Management, Federal Reserve Board, https://www.federalreserve.gov/supervisionreg/srletters/SR2602.htm (accessed 2026-12-30)
+- [P] Conflicts of Interest Associated with the Use of Predictive Data Analytics, U.S. Securities and Exchange Commission, https://www.sec.gov/rules-regulations/2025/06/s7-12-23 (accessed 2026-12-30)
+- [P] Are there restrictions on the use of automated decision-making?, European Commission, https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals/are-there-restrictions-use-automated-decision-making_en (accessed 2026-12-30)
+- [P] AI Act Annex III, EU AI Act Service Desk, https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3 (accessed 2026-12-30)
+- [S] Case study: AI-powered commercial loan document review, EY, https://www.ey.com/en_us/insights/banking-capital-markets/case-study-ai-powered-commercial-loan-document-review (accessed 2026-12-30)
+- [S] Societe Generale automates KYC document checks with AI, case-studies.ai, https://case-studies.ai/case-studies/process-automation/PA-209-kyc-document-checks-societe-generale (accessed 2026-12-30)
+- [S] RAKBANK customer story, Microsoft, https://www.microsoft.com/en/customers/story/24080-rakbank-azure-open-ai-service (accessed 2026-12-30)
+- [P] Business Trends and Outlook Survey, U.S. Census Bureau, https://www.census.gov/hfp/btos/data_downloads (accessed 2026-12-30)
+- [S] How many finance and insurance firms use AI? 2026 numbers, BuildWithTrend, https://buildwithtrend.com/articles/ai-use-finance-insurance (accessed 2026-12-30)

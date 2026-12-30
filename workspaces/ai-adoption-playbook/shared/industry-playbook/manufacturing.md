@@ -1,6 +1,8 @@
 # Industry Playbook: Manufacturing
 
 Status: researched (2026-12-30)
+Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -36,26 +38,26 @@ Partially regulated and sector-specific.
 
 ## Benchmarks and Metrics
 
-- **Frontier-site gains:** WEF's 2025 Lighthouse cohort averaged 40% higher labour productivity, 48% shorter lead time, 41% fewer product defects, and 44% shorter cycle time; AI and generative AI enabled up to 50% of top use cases.
-- **Mainstream adoption:** Deloitte's 2025 survey found 29% using AI/ML at facility or network level and 23% piloting AI/ML; 24% had deployed generative AI and 38% were piloting it.
-- **Scaling gap:** 94% of manufacturers were exploring or had implemented AI in October 2026, but only 17% were expanding across multiple functions and 38% were running pilots or small-scale projects.
-- **Maturity payoff:** Lighthouses mature in quality, maintenance, and workforce practices were twice as likely to scale, with 18% median productivity gains versus 9% for less mature sites.
+- **Frontier-site gains - WEF Global Lighthouse Network (as of 2025-09):** WEF's 2025 Lighthouse cohort averaged 40% higher labour productivity, 48% shorter lead time, 41% fewer product defects, and 44% shorter cycle time; AI and generative AI enabled up to 50% of top use cases.
+- **Mainstream adoption - Deloitte (as of 2025):** Deloitte's 2025 survey found 29% using AI/ML at facility or network level and 23% piloting AI/ML; 24% had deployed generative AI and 38% were piloting it.
+- **Scaling gap (as of 2026-10):** 94% of manufacturers were exploring or had implemented AI in October 2026, but only 17% were expanding across multiple functions and 38% were running pilots or small-scale projects.
+- **Maturity payoff - WEF Global Lighthouse Network (as of 2025):** Lighthouses mature in quality, maintenance, and workforce practices were twice as likely to scale, with 18% median productivity gains versus 9% for less mature sites.
 
 ## Sources
 
-- Survey: GenAI Adoption Surges In Manufacturing, Manufacturing Leadership Council, https://manufacturingleadershipcouncil.com/survey-genai-adoption-surges-as-manufacturers-continue-to-grapple-with-data-skills-issues (accessed 2026-12-30)
-- Manufacturing Industry Pulse Report, Sikich, https://go.sikich.com/rs/345-ICF-683/images/Sikich%20Manufacturing%20Industry%20Pulse%20Report.pdf?version=0 (accessed 2026-12-30)
-- Results of the VDMA survey Artificial Intelligence and Machine Learning in Mechanical and Plant Engineering, VDMA, https://www.vdma.eu/documents/d/group-34568/2026-10-20-vdma-sud-ki-umf-2026-v07-3o-en (accessed 2026-12-30)
-- The Great Acceleration, Manufacturers Alliance, https://www.manufacturersalliance.org/sites/default/files/2026-05/AI2026-Report-F.pdf (accessed 2026-12-30)
-- 2025 Smart manufacturing survey, Deloitte, https://www.deloitte.com/global/en/insights/industry/manufacturing-industrial-products/2025-smart-manufacturing-survey.html (accessed 2026-12-30)
-- Global Lighthouse Network 2025, World Economic Forum, https://www.weforum.org/press/2025/09/global-lighthouse-network-2025-world-economic-forum-recognizes-12-new-sites-driving-holistic-transformation-in-manufacturing (accessed 2026-12-30)
-- The Mindset Shifts Driving Impact and Scale in Digital Transformation, World Economic Forum, https://reports.weforum.org/docs/WEF_Global_Lighthouse_Network_2025.pdf (accessed 2026-12-30)
-- Why some industrial transformations succeed and scale?, World Economic Forum, https://www.weforum.org/stories/2025/10/takeaways-from-the-world-largest-dataset-industrial-transformation (accessed 2026-12-30)
-- BlueScope saves ~2,000 hours with predictive maintenance, Siemens, https://news.siemens.com/en-us/bluescope-predictive-maintenance (accessed 2026-12-30)
-- Here's what AI for manufacturers looks like in 2026, RSM US, https://www.rsmus.com/insights/industries/manufacturing/manufacturers-using-ai-2026 (accessed 2026-12-30)
-- ISO/IEC 42001 explained, ISO, https://www.iso.org/insights/iso-42001-explained (accessed 2026-12-30)
-- Auditing a Quality Management System that uses Artificial Intelligence (AI) systems, ISO/TC 176 Auditing Practices Group, https://committee.iso.org/files/live/sites/tc176/files/2026%20APG%20Papers/Auditing%20a%20QMS%20using%20AI.pdf (accessed 2026-12-30)
-- IATF 16949:2016 - Sanctioned Interpretations (November 2025), International Automotive Task Force, https://www.iatfglobaloversight.org/wp/wp-content/uploads/2025/11/IATF-16949-SIs-Nov-2025.pdf (accessed 2026-12-30)
-- Regulation (EU) 2023/1230 (Machinery Regulation), EUR-Lex, https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng (accessed 2026-12-30)
-- Regulation (EU) 2026/1744 (Digital Omnibus on AI), EUR-Lex, https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng (accessed 2026-12-30)
-- Article 6 - Classification rules for high-risk AI systems, EU AI Act Service Desk, https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6 (accessed 2026-12-30)
+- [P] Survey: GenAI Adoption Surges In Manufacturing, Manufacturing Leadership Council, https://manufacturingleadershipcouncil.com/survey-genai-adoption-surges-as-manufacturers-continue-to-grapple-with-data-skills-issues (accessed 2026-12-30)
+- [P] Manufacturing Industry Pulse Report, Sikich, https://go.sikich.com/rs/345-ICF-683/images/Sikich%20Manufacturing%20Industry%20Pulse%20Report.pdf?version=0 (accessed 2026-12-30)
+- [P] Results of the VDMA survey Artificial Intelligence and Machine Learning in Mechanical and Plant Engineering, VDMA, https://www.vdma.eu/documents/d/group-34568/2026-10-20-vdma-sud-ki-umf-2026-v07-3o-en (accessed 2026-12-30)
+- [P] The Great Acceleration, Manufacturers Alliance, https://www.manufacturersalliance.org/sites/default/files/2026-05/AI2026-Report-F.pdf (accessed 2026-12-30)
+- [P] 2025 Smart manufacturing survey, Deloitte, https://www.deloitte.com/global/en/insights/industry/manufacturing-industrial-products/2025-smart-manufacturing-survey.html (accessed 2026-12-30)
+- [P] Global Lighthouse Network 2025, World Economic Forum, https://www.weforum.org/press/2025/09/global-lighthouse-network-2025-world-economic-forum-recognizes-12-new-sites-driving-holistic-transformation-in-manufacturing (accessed 2026-12-30)
+- [P] The Mindset Shifts Driving Impact and Scale in Digital Transformation, World Economic Forum, https://reports.weforum.org/docs/WEF_Global_Lighthouse_Network_2025.pdf (accessed 2026-12-30)
+- [P] Why some industrial transformations succeed and scale?, World Economic Forum, https://www.weforum.org/stories/2025/10/takeaways-from-the-world-largest-dataset-industrial-transformation (accessed 2026-12-30)
+- [S] BlueScope saves ~2,000 hours with predictive maintenance, Siemens, https://news.siemens.com/en-us/bluescope-predictive-maintenance (accessed 2026-12-30)
+- [S] Here's what AI for manufacturers looks like in 2026, RSM US, https://www.rsmus.com/insights/industries/manufacturing/manufacturers-using-ai-2026 (accessed 2026-12-30)
+- [P] ISO/IEC 42001 explained, ISO, https://www.iso.org/insights/iso-42001-explained (accessed 2026-12-30)
+- [P] Auditing a Quality Management System that uses Artificial Intelligence (AI) systems, ISO/TC 176 Auditing Practices Group, https://committee.iso.org/files/live/sites/tc176/files/2026%20APG%20Papers/Auditing%20a%20QMS%20using%20AI.pdf (accessed 2026-12-30)
+- [P] IATF 16949:2016 - Sanctioned Interpretations (November 2025), International Automotive Task Force, https://www.iatfglobaloversight.org/wp/wp-content/uploads/2025/11/IATF-16949-SIs-Nov-2025.pdf (accessed 2026-12-30)
+- [P] Regulation (EU) 2023/1230 (Machinery Regulation), EUR-Lex, https://eur-lex.europa.eu/eli/reg/2023/1230/2026-07-27/eng (accessed 2026-12-30)
+- [P] Regulation (EU) 2026/1744 (Digital Omnibus on AI), EUR-Lex, https://eur-lex.europa.eu/eli/reg/2026/1744/oj/eng (accessed 2026-12-30)
+- [P] Article 6 - Classification rules for high-risk AI systems, EU AI Act Service Desk, https://ai-act-service-desk.ec.europa.eu/en/ai-act/article-6 (accessed 2026-12-30)

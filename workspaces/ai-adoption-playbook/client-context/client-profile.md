@@ -17,3 +17,7 @@
 ## Model Preferences
 
 {{MODEL_PREFERENCES}}
+
+## Support
+
+- Ongoing support retained: {{ONGOING_SUPPORT}}

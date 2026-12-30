@@ -1,6 +1,6 @@
 # Onboarding Questionnaire: AI Adoption Playbook
 
-Read this file when the user types "setup". Ask ALL questions below in a single conversational pass. The user should be able to answer everything in one message. These configure the client context for the current engagement and hydrate placeholders across the workspace. Per-stage inputs such as discovery-call notes, process documents, interview transcripts, and live operational metrics are collected at the start of each stage run by that stage's `CONTEXT.md`.
+Read this file when the user types "setup". Run setup in a per-client workspace copy, not the pristine template. Ask ALL questions below in a single conversational pass. The user should be able to answer everything in one message. These configure the client context for the current engagement and hydrate placeholders across the workspace. Per-stage inputs such as discovery-call notes, process documents, interview transcripts, and live operational metrics are collected through `engagement-intake/` and at the start of each stage run by that stage's `CONTEXT.md`.
 
 ---
 
@@ -18,7 +18,7 @@ Ask these questions all at once. The user should be able to answer everything in
 - Type: selection
 - Options: technology & telecommunications, finance, healthcare & pharma, retail & e-commerce, insurance, manufacturing, logistics, services
 - Default: services
-- Note: The answer selects the matching file in `shared/industry-playbook/`.
+- Note: Map the answer to the industry playbook file: technology & telecommunications -> `technology-telecommunications.md`; finance -> `finance.md`; healthcare & pharma -> `healthcare-pharma.md`; retail & e-commerce -> `retail-ecommerce.md`; insurance -> `insurance.md`; manufacturing -> `manufacturing.md`; logistics -> `logistics.md`; services -> `services.md`. For any other industry, use `services.md` as the generic baseline, run the research skill for sector-specific barriers and compliance controls, and record the playbook gap in the Stage 01 output.
 
 ### Q3: What process areas or business units are in scope for this engagement?
 - Placeholder: `{{ENGAGEMENT_SCOPE}}`
@@ -73,10 +73,11 @@ Ask these questions all at once. The user should be able to answer everything in
 - Default: "To be defined with the client in the Design stage"
 
 ### Q10: Does this client retain ongoing support after handoff? (optional stage)
+- Placeholder: `{{ONGOING_SUPPORT}}`
+- Files: `client-context/client-profile.md`
 - Type: yes/no
 - Default: No
-- If YES: Keep `stages/07-support/` and include ongoing support in the engagement plan.
-- If NO: Skip Stage 07 for this engagement. If the workspace is dedicated to this client, remove `stages/07-support/` and its routing entries from `CLAUDE.md` (folder map, Routing row, What to Load row) and `CONTEXT.md` (Task Routing row).
+- Note: Record the answer in client context. Keep `stages/07-support/` in the template and in every client copy; never remove optional stages during setup. Stage 07 stays gated on this value and runs only when the answer is Yes.
 
 ---
 
@@ -84,8 +85,8 @@ Ask these questions all at once. The user should be able to answer everything in
 
 Replace every placeholder listed above with the client's answers. Use the defaults for any question the user skips. Then verify that no double-brace SCREAMING_SNAKE_CASE placeholder remains in the hydration targets. Do not scan `setup/questionnaire.md` or code inside `skills/`, where double braces are ordinary syntax.
 
-If Q10 is NO and the workspace is dedicated to this client, remove `stages/07-support/` and its routing entries in `CLAUDE.md` (folder map, Routing row, What to Load row) and `CONTEXT.md` (Task Routing row). Otherwise, leave the stage in place; its `CONTEXT.md` already gates it on retained support.
+Always keep `stages/07-support/` and its routing entries in place. Record `Ongoing support retained: Yes` or `No` in `client-context/client-profile.md`; Stage 07 reads that field and is skipped when the answer is No.
 
 Tell the user:
 
-"You are set up for [client name] in [industry]. The client profile, compliance profile, and metrics are recorded in `client-context/`. Start with Stage 01 (`stages/01-assess/CONTEXT.md`) and provide the engagement materials and discovery-call notes. Each later stage will collect its own run-specific inputs when you start it."
+"You are set up for [client name] in [industry]. The client profile, compliance profile, and metrics are recorded in `client-context/`. Complete the intake checklist and discovery-call notes in `engagement-intake/`, then start Stage 01 (`stages/01-assess/CONTEXT.md`). Each later stage will collect its own run-specific inputs when you start it."

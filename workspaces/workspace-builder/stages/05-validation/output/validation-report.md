@@ -56,3 +56,19 @@ After applying the fixes, all failed checks were re-run:
 - `.gitkeep` check: every `output/` folder has `.gitkeep`.
 - Questionnaire copy check: `setup/questionnaire.md` is identical to `stages/04-questionnaire-design/output/questionnaire.md`.
 - Audit wording check: all 7 stage process sections mention the audit before writing output.
+
+## Post-Promotion Changes
+
+This report validates the workspace at its builder output path and pre-research state. After validation, the workspace was promoted to `workspaces/ai-adoption-playbook/` and its questionnaire to `workspaces/ai-adoption-playbook/setup/questionnaire.md`. The eight industry playbook files under `shared/industry-playbook/` were then populated with source-backed research (see `shared/industry-playbook/research-sources.md`), and the workspace was registered in the root `CLAUDE.md` and `README.md`. Later post-promotion edits added the per-client engagement pattern and `engagement-intake/` folder with a concrete Stage 01 intake prompt, wired the value framework and final delivery review gates into the stage contracts, added explicit industry playbook mapping and fallback, recorded link-check and claim spot-check results, and added an operating guide, client data-handling rules, source-type tags with benchmark `as of` dates, and benefits-realization checkpoints. Paths in the check results above refer to the pre-promotion builder locations.
+
+## Post-Promotion Re-Validation (2026-12-30)
+
+Re-ran the checks after the post-promotion edits and completed an end-to-end dry run:
+
+- Cross-reference script: all static Inputs paths resolve; all quoted section headings match target headings; runtime input paths resolve after the dry run produced them.
+- Placeholder mapping: 10 placeholders, 10 questions (Q1-Q10), exact file-list match in both directions; no orphaned placeholders or questions.
+- Line counts: no CONTEXT.md over 80 lines; no non-skill reference over 200 lines.
+- Em dash, trailing whitespace, absolute path, naming, and `.gitkeep` scans: clean. Every stage `output/` folder contains only `.gitkeep`.
+- Stage contracts: checkpoint step numbers valid; all process sections mention running the audit before writing output. Fixed Stage 01 partial mode so the Preliminary Adoption Snapshot also runs the audit before writing.
+- Multi-client flow: copied the template to an ignored `engagements/northwind-logistics/` path, hydrated all 10 placeholders across 11 files, verified the template retained all 10 placeholders, verified Q10 recorded `Ongoing support retained: No` while keeping `stages/07-support/`, and confirmed client copies, intake materials, and `.env` were gitignored.
+- End-to-end dry run: ran setup, intake, and Stages 01 through 07 in a scratch client copy with `Ongoing support retained: Yes`. All seven stages produced their declared outputs; every next-stage input resolved; Stage 03 build manifest matched every package file and Stage 06 transfer register listed every build asset ID; the support gate allowed Stage 07. The only missing declared output was the conditional partial-mode snapshot, as expected in full mode. Scratch copies were removed after verification.

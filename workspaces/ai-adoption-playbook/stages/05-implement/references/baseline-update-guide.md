@@ -4,11 +4,12 @@ Compare post-launch performance to the assessment baseline and record the new ba
 
 ## Steps
 
-1. Pull the baseline metrics from the Adoption Gap & Readiness Report.
-2. Measure the same metrics after launch over an agreed window.
-3. Record both values, dates, data source, and any caveats.
-4. Note whether targets from the Design Spec are on track.
-5. Set the post-launch baseline for the handoff pack and support reviews.
+1. Pull the baseline metrics from the Stage 01 Adoption Gap & Readiness Report.
+2. Measure the same metrics after launch over an agreed window using the same metric definitions and data sources.
+3. Record both values, measurement window, dates, data source, and any caveats.
+4. Note whether targets from the Design Spec are met, on track, or missed with an explanation.
+5. If a definition or source changes, record the restatement and reason.
+6. Set the post-launch baseline for the handoff pack and support reviews.
 
 ## Measurement Table
 

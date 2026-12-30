@@ -39,6 +39,12 @@ Industry: {{INDUSTRY}}
 |------|-----------|-------|----------|----------|
 | | | | | |
 
+## Benefits Realization
+
+| Metric | Stage 01 Baseline | Post-Launch Result | Target | Status | Measurement Window | Source |
+|--------|-------------------|--------------------|--------|--------|--------------------|--------|
+| | | | | | | |
+
 ## Improvement Backlog
 
 | Item | Source | Priority | Owner | Target |

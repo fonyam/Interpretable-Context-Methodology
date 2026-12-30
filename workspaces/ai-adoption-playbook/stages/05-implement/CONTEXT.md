@@ -8,6 +8,7 @@ Deploy the validated workflow into the client's environment and enable the team.
 |--------|--------------|---------------|-----|
 | Stage 04 | `../04-test/output/validation-qa-report.md` | Full file | Validate sign-off and known limitations |
 | Stage 03 | `../03-build/output/workflow-build-package/` | Deployable assets and build manifest | Assets to deploy into the client environment |
+| Stage 01 | `../01-assess/output/adoption-gap-readiness-report.md` | "Adoption Baseline and Metrics" section | Source baseline for post-launch comparison |
 | Reference | `references/rollout-change-management.md` | Full file | Plan phased rollout and adoption |
 | Reference | `references/training-templates.md` | Full file | Deliver team training |
 | Reference | `references/deployment-access-checklist.md` | Full file | Configure environment, access, go-live |
@@ -21,7 +22,7 @@ Deploy the validated workflow into the client's environment and enable the team.
 1. Confirm the Validation & QA Report sign-off recommendation and note known limitations.
 2. Deploy the validated Workflow Build Package into the client environment using the deployment and access checklist.
 3. Enable the team: deliver training, update SOPs, and record access and configuration details.
-4. Measure post-launch baseline metrics against the assessment baseline.
+4. Using `references/baseline-update-guide.md`, measure the same Stage 01 baseline metrics over the agreed window, record values and sources, and explain variances against targets.
 5. Run the audit, then write the Deployment & Enablement Pack to `output/`.
 
 ## Checkpoints
@@ -29,6 +30,7 @@ Deploy the validated workflow into the client's environment and enable the team.
 | After Step | Agent Presents | Human Decides |
 |------------|---------------|---------------|
 | 2 | Deployment checklist results and go-live status | Approve go-live and rollout pace |
+| 4 | Post-launch baseline compared with Stage 01 metrics, targets, measurement window, and variances | Confirm benefits-realization result and corrective actions before handoff |
 
 ## Audit
 
@@ -37,7 +39,7 @@ Deploy the validated workflow into the client's environment and enable the team.
 | Sign-off respected | Deployment follows the QA recommendation; known limitations are addressed or accepted |
 | Deployment record | Checklist records environment, permissions, credentials location, and go-live status |
 | Enablement evidence | Training session records and updated SOPs are included |
-| Baseline measured | Post-launch metrics are compared with the assessment baseline |
+| Baseline comparability | Post-launch metrics use the same definitions, sources, and measurement window as Stage 01; variances and targets are stated |
 
 ## Outputs
 

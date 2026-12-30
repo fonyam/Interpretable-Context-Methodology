@@ -1,6 +1,8 @@
 # Industry Playbook: Retail and E-commerce
 
 Status: researched (2026-12-30)
+Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -37,22 +39,22 @@ Regulated but not AI-specific: retail and e-commerce face consumer protection, p
 
 ## Benchmarks and Metrics
 
-- **U.S. Census BTOS (May 2026).** About 14% of retail trade firms use AI and about 17% expect to within 6 months; 19.8% of all firms and 37% of firms with 250+ employees use AI.
-- **McKinsey State of AI 2026 (1,719 respondents).** Nearly 9 in 10 report regular AI use in at least one function; 37% attribute any EBIT impact; 6% are high performers with 5%+ EBIT impact.
-- **McKinsey and EuroCommerce (2026).** Nearly 9 in 10 European retailers report AI adoption, but a similar share report no meaningful bottom-line impact.
-- **Linnworks (2026).** 53% say AI is scaled or broadly adopted, 62% have an AI assistant, 58% trust AI demand forecasts, and only 37% trust AI purchasing decisions.
+- **U.S. Census BTOS (as of 2026-05-03).** About 14% of retail trade firms use AI and about 17% expect to within 6 months; 19.8% of all firms and 37% of firms with 250+ employees use AI.
+- **McKinsey State of AI (as of 2026-08; 1,719 respondents).** Nearly 9 in 10 report regular AI use in at least one function; 37% attribute any EBIT impact; 6% are high performers with 5%+ EBIT impact.
+- **McKinsey and EuroCommerce (as of 2026-06).** Nearly 9 in 10 European retailers report AI adoption, but a similar share report no meaningful bottom-line impact.
+- **Linnworks (as of 2026-11).** 53% say AI is scaled or broadly adopted, 62% have an AI assistant, 58% trust AI demand forecasts, and only 37% trust AI purchasing decisions.
 
 ## Sources
 
-- Rewiring retail in Europe: The AI imperative, McKinsey & Company and EuroCommerce, June 2026, https://www.mckinsey.com/industries/retail/our-insights/rewiring-retail-in-europe-the-ai-imperative (accessed 2026-12-30)
-- State of AI Adoption in Retail and CPG: 2026 Executive Survey, Deloitte, https://www.deloitte.com/us/en/industries/consumer/articles/state-of-ai-adoption-in-retail-cpg-executive-survey.html (accessed 2026-12-30)
-- US e-commerce businesses embrace AI but aren't ready to let it control the purse strings, Linnworks via PR Newswire, November 12, 2026, https://www.prnewswire.com/news-releases/us-e-commerce-businesses-embrace-ai-but-arent-ready-to-let-it-control-the-purse-strings-302937286.html (accessed 2026-12-30)
-- Merchants unleashed: How agentic AI transforms retail merchandising, McKinsey & Company, 2026, https://www.mckinsey.com/industries/retail/our-insights/merchants-unleashed-how-agentic-ai-transforms-retail-merchandising (accessed 2026-12-30)
-- FTC Announces Crackdown on Deceptive AI Claims and Schemes, Federal Trade Commission, September 25, 2024, https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes (accessed 2026-12-30)
-- Consumer Reviews and Testimonials Rule: Questions and Answers, Federal Trade Commission, https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers (accessed 2026-12-30)
-- California Consumer Privacy Act (CCPA), California Attorney General, updated August 28, 2026, https://oag.ca.gov/privacy/ccpa (accessed 2026-12-30)
-- Enforcement and sanctions, European Commission, https://commission.europa.eu/law/law-topic/data-protection/rules-business-and-organisations/enforcement-and-sanctions_en (accessed 2026-12-30)
-- PCI DSS v4.0.1, PCI Security Standards Council, https://www.pcisecuritystandards.org/document_library/ (accessed 2026-12-30)
-- CPSC Implements Mandatory eFiling for Certificates of Compliance, U.S. Consumer Product Safety Commission, 2026, https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Implements-Mandatory-eFiling-for-Certificates-of-Compliance-Targeting-Dangerous-Foreign-Imports (accessed 2026-12-30)
-- Business Trends and Outlook Survey, U.S. Census Bureau, https://www.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html (accessed 2026-12-30)
-- The state of AI in 2026: On the road to ROI, McKinsey & Company, August 2026, https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai (accessed 2026-12-30)
+- [P] Rewiring retail in Europe: The AI imperative, McKinsey & Company and EuroCommerce, June 2026, https://www.mckinsey.com/industries/retail/our-insights/rewiring-retail-in-europe-the-ai-imperative (accessed 2026-12-30)
+- [P] State of AI Adoption in Retail and CPG: 2026 Executive Survey, Deloitte, https://www.deloitte.com/us/en/industries/consumer/articles/state-of-ai-adoption-in-retail-cpg-executive-survey.html (accessed 2026-12-30)
+- [P] US e-commerce businesses embrace AI but aren't ready to let it control the purse strings, Linnworks via PR Newswire, November 12, 2026, https://www.prnewswire.com/news-releases/us-e-commerce-businesses-embrace-ai-but-arent-ready-to-let-it-control-the-purse-strings-302937286.html (accessed 2026-12-30)
+- [P] Merchants unleashed: How agentic AI transforms retail merchandising, McKinsey & Company, 2026, https://www.mckinsey.com/industries/retail/our-insights/merchants-unleashed-how-agentic-ai-transforms-retail-merchandising (accessed 2026-12-30)
+- [P] FTC Announces Crackdown on Deceptive AI Claims and Schemes, Federal Trade Commission, September 25, 2024, https://www.ftc.gov/news-events/news/press-releases/2024/09/ftc-announces-crackdown-deceptive-ai-claims-schemes (accessed 2026-12-30)
+- [P] Consumer Reviews and Testimonials Rule: Questions and Answers, Federal Trade Commission, https://www.ftc.gov/business-guidance/resources/consumer-reviews-testimonials-rule-questions-answers (accessed 2026-12-30)
+- [P] California Consumer Privacy Act (CCPA), California Attorney General, updated August 28, 2026, https://oag.ca.gov/privacy/ccpa (accessed 2026-12-30)
+- [P] Enforcement and sanctions, European Commission, https://commission.europa.eu/law/law-topic/data-protection/rules-business-and-organisations/enforcement-and-sanctions_en (accessed 2026-12-30)
+- [P] PCI DSS v4.0.1, PCI Security Standards Council, https://www.pcisecuritystandards.org/document_library/ (accessed 2026-12-30)
+- [P] CPSC Implements Mandatory eFiling for Certificates of Compliance, U.S. Consumer Product Safety Commission, 2026, https://www.cpsc.gov/Newsroom/News-Releases/2026/CPSC-Implements-Mandatory-eFiling-for-Certificates-of-Compliance-Targeting-Dangerous-Foreign-Imports (accessed 2026-12-30)
+- [P] Business Trends and Outlook Survey, U.S. Census Bureau, https://www.census.gov/data/experimental-data-products/business-trends-and-outlook-survey.html (accessed 2026-12-30)
+- [P] The state of AI in 2026: On the road to ROI, McKinsey & Company, August 2026, https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai (accessed 2026-12-30)
