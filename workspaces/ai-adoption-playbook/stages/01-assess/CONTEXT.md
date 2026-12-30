@@ -26,7 +26,7 @@ Diagnose the client's AI adoption gap and barriers.
 2. Determine mode from the reply: partial (pre-signing, discovery-call based) or full (post-signing).
 3. Load the selected industry playbook file and, for regulated industries, applicable compliance controls. If the industry is not in the eight playbooks, apply the fallback in `../../shared/industry-playbook/CONTEXT.md` and flag the gap.
 4. Gather client inputs through document review, interviews, and tool and data inventory.
-5. Partial mode: form barrier hypotheses, likely opportunity areas, industry context, and estimated scope; write the Preliminary Adoption Snapshot and stop.
+5. Partial mode: form barrier hypotheses, likely opportunity areas, industry context, and estimated scope; run the audit, then write the Preliminary Adoption Snapshot and stop.
 6. Full mode: establish the adoption baseline and metrics, diagnose barriers against the industry barrier taxonomy, inventory process, tool, and data, capture compliance constraints, score readiness, and prioritize opportunities.
 7. Run the audit, then write the Adoption Gap & Readiness Report to `output/`.
 
