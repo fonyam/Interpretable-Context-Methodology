@@ -7,7 +7,7 @@ One file per target industry: adoption barriers, root causes, intervention patte
 | Source | File/Location | Section/Scope | Why |
 |--------|---------------|---------------|-----|
 | Client context | `../../client-context/client-profile.md` | Industry field | Select the matching industry file |
-| Research sources | `research-sources.md` | Full file | Seed benchmarks and adoption figures |
+| Research sources | `research-sources.md` | Full file | Research method, verification log, seed materials, and maintenance cadence |
 | Skill | `../../skills/research/SKILL.md` | Full file | Fill research gaps with primary sources |
 | Industry playbook | `technology-telecommunications.md` | Full file (matching industry only) | Technology and telecommunications barriers and controls |
 | Industry playbook | `finance.md` | Full file (matching industry only) | Finance barriers and controls |
@@ -20,13 +20,15 @@ One file per target industry: adoption barriers, root causes, intervention patte
 
 ## Process
 
-1. Identify the client's industry from client context.
+1. Identify the client's industry from client context and map it to a file: technology & telecommunications -> `technology-telecommunications.md`; finance -> `finance.md`; healthcare & pharma -> `healthcare-pharma.md`; retail & e-commerce -> `retail-ecommerce.md`; insurance -> `insurance.md`; manufacturing -> `manufacturing.md`; logistics -> `logistics.md`; services -> `services.md`.
 2. Load only the matching industry file.
-3. If a section is still a stub, run the research skill to populate it from the seed sources and primary research.
-4. Keep one file per industry; no facts duplicated across industry files.
+3. If the industry is not one of the eight, use `services.md` as the generic baseline, run `../../skills/research/SKILL.md` for sector-specific barriers and compliance controls, and record the playbook gap in the Stage 01 output.
+4. If a section is still a stub, run the research skill to populate it from the seed sources and primary research.
+5. Keep one file per industry; no facts duplicated across industry files.
+6. Review each file on the cadence in `research-sources.md`, recheck links and sources, and update its `Last reviewed` date.
 
 ## Outputs
 
 | Artifact | Location | Format |
 |----------|----------|--------|
-| Industry playbook file | `shared/industry-playbook/<industry>.md` | Markdown with five standard sections plus sources |
+| Industry playbook file | `shared/industry-playbook/<industry>.md` | Markdown with five standard sections, `Last reviewed` date, and sources |

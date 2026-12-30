@@ -1,6 +1,7 @@
 # Industry Playbook: Retail and E-commerce
 
 Status: researched (2026-12-30)
+Last reviewed: 2026-12-30
 
 ## Adoption Barriers
 
