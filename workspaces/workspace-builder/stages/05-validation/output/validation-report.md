@@ -56,3 +56,7 @@ After applying the fixes, all failed checks were re-run:
 - `.gitkeep` check: every `output/` folder has `.gitkeep`.
 - Questionnaire copy check: `setup/questionnaire.md` is identical to `stages/04-questionnaire-design/output/questionnaire.md`.
 - Audit wording check: all 7 stage process sections mention the audit before writing output.
+
+## Post-Promotion Changes
+
+This report validates the workspace at its builder output path and pre-research state. After validation, the workspace was promoted to `workspaces/ai-adoption-playbook/` and its questionnaire to `workspaces/ai-adoption-playbook/setup/questionnaire.md`. The eight industry playbook files under `shared/industry-playbook/` were then populated with source-backed research (see `shared/industry-playbook/research-sources.md`), and the workspace was registered in the root `CLAUDE.md` and `README.md`. Paths in the check results above refer to the pre-promotion builder locations.
