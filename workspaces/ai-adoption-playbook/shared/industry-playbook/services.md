@@ -2,6 +2,7 @@
 
 Status: researched (2026-12-30)
 Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -37,20 +38,20 @@ Regulated professions. Legal and accounting services are licensed and subject to
 
 ## Benchmarks and Metrics
 
-- **74%** of surveyed professionals use AI weekly; **91%** say their organization is falling short of AI's potential (Thomson Reuters, 2026; n=1,816, 62 countries).
-- **34%** of law firm professionals use unauthorized AI; **50%** say AI strategy is invisible in day-to-day work (Thomson Reuters Institute, 2026; n=736).
-- **85%** of legal professionals report some AI adoption at their firm, up from 79% in 2025 (Clio 2026 Legal Trends Report).
-- **Track:** approved-tool adoption, shadow-AI rate, output verification pass rate, realization and write-down, matter cycle time, client satisfaction, confidentiality incidents, and training completion.
+- **Professional AI use - Thomson Reuters (as of 2026-06; n=1,816, 62 countries):** 74% of surveyed professionals use AI weekly; 91% say their organization is falling short of AI's potential.
+- **Law firm AI governance - Thomson Reuters Institute (as of 2026; n=736):** 34% of law firm professionals use unauthorized AI; 50% say AI strategy is invisible in day-to-day work.
+- **Legal AI adoption - Clio (as of 2026):** 85% of legal professionals report some AI adoption at their firm, up from 79% in 2025.
+- **Metrics to track:** approved-tool adoption, shadow-AI rate, output verification pass rate, realization and write-down, matter cycle time, client satisfaction, confidentiality incidents, and training completion.
 
 ## Sources
 
-- AI is Ready but Firms are Not: How Falling Behind on AI Implementation is Costing Clients and Talent, Thomson Reuters, June 22, 2026, https://thomsonreuters.com/en/press-releases/2026/june/ai-is-ready-but-firms-are-not-how-falling-behind-on-ai-implementation-is-costing-clients-and-talent (accessed 2026-12-30)
-- Future of Professionals Report 2026: Actionable insights for law firm leaders, Thomson Reuters Institute, https://thomsonreuters.com/en/institute/future-of-professionals-2026/report-legal (accessed 2026-12-30)
-- Clio's 2026 Legal Trends Report reveals record gains in billable time as AI reshapes law firm economics, Clio, https://www.clio.com/about/press/2026-legal-trends-report/ (accessed 2026-12-30)
-- AICPA Survey Cites Change Management for Technology and AI as Top Long-Term Issue Facing Accounting Firms, AICPA, June 23, 2026, https://www.aicpa-cima.com/news/article/aicpa-survey-cites-change-management-for-technology-and-ai-as-top-long-term-issue-facing-accounting-firms (accessed 2026-12-30)
-- Global Survey Reveals Growing AI Adoption Gap As Organizations Struggle with Talent, Technology, and Governance Readiness, AICPA and CIMA, February 25, 2026, https://www.aicpa-cima.com/news/article/global-survey-reveals-growing-ai-adoption-gap-as-organizations-struggle-with (accessed 2026-12-30)
-- Formal Opinion 512: Generative Artificial Intelligence Tools, American Bar Association, July 29, 2024, https://americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf (accessed 2026-12-30)
-- Code of Professional Conduct, AICPA, https://pub.aicpa.org/codeofconduct/ethicsresources/et-cod.pdf (accessed 2026-12-30)
-- California Consumer Privacy Act (CCPA), California Attorney General, https://oag.ca.gov/privacy/ccpa (accessed 2026-12-30)
-- AI Act, European Commission, https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (accessed 2026-12-30)
-- Regulation (EU) 2016/679 (GDPR), European Commission / EUR-Lex, https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng (accessed 2026-12-30)
+- [P] AI is Ready but Firms are Not: How Falling Behind on AI Implementation is Costing Clients and Talent, Thomson Reuters, June 22, 2026, https://thomsonreuters.com/en/press-releases/2026/june/ai-is-ready-but-firms-are-not-how-falling-behind-on-ai-implementation-is-costing-clients-and-talent (accessed 2026-12-30)
+- [P] Future of Professionals Report 2026: Actionable insights for law firm leaders, Thomson Reuters Institute, https://thomsonreuters.com/en/institute/future-of-professionals-2026/report-legal (accessed 2026-12-30)
+- [P] Clio's 2026 Legal Trends Report reveals record gains in billable time as AI reshapes law firm economics, Clio, https://www.clio.com/about/press/2026-legal-trends-report/ (accessed 2026-12-30)
+- [P] AICPA Survey Cites Change Management for Technology and AI as Top Long-Term Issue Facing Accounting Firms, AICPA, June 23, 2026, https://www.aicpa-cima.com/news/article/aicpa-survey-cites-change-management-for-technology-and-ai-as-top-long-term-issue-facing-accounting-firms (accessed 2026-12-30)
+- [P] Global Survey Reveals Growing AI Adoption Gap As Organizations Struggle with Talent, Technology, and Governance Readiness, AICPA and CIMA, February 25, 2026, https://www.aicpa-cima.com/news/article/global-survey-reveals-growing-ai-adoption-gap-as-organizations-struggle-with (accessed 2026-12-30)
+- [P] Formal Opinion 512: Generative Artificial Intelligence Tools, American Bar Association, July 29, 2024, https://americanbar.org/content/dam/aba/administrative/professional_responsibility/ethics-opinions/aba-formal-opinion-512.pdf (accessed 2026-12-30)
+- [P] Code of Professional Conduct, AICPA, https://pub.aicpa.org/codeofconduct/ethicsresources/et-cod.pdf (accessed 2026-12-30)
+- [P] California Consumer Privacy Act (CCPA), California Attorney General, https://oag.ca.gov/privacy/ccpa (accessed 2026-12-30)
+- [P] AI Act, European Commission, https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (accessed 2026-12-30)
+- [P] Regulation (EU) 2016/679 (GDPR), European Commission / EUR-Lex, https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng (accessed 2026-12-30)

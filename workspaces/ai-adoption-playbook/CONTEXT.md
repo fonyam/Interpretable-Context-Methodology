@@ -6,6 +6,8 @@ Consulting workflow that takes a client from AI adoption gap assessment through 
 
 | Task Type | Go To | Description |
 |-----------|-------|-------------|
+| Run an engagement end to end | `operating-guide.md` | Start, per-stage inputs, checkpoints, audits, failed audits, and re-runs |
+| Handle client data safely | `data-handling.md` | Confidential client materials, secrets, and tracked-file rules |
 | Collect engagement intake | `engagement-intake/CONTEXT.md` | Intake checklist, client materials, and discovery-call notes |
 | Assess adoption gap | `stages/01-assess/CONTEXT.md` | Partial preliminary snapshot or full Adoption Gap & Readiness Report |
 | Design workflow solution | `stages/02-design/CONTEXT.md` | Write the AI Workflow Design Spec |
@@ -19,6 +21,8 @@ Consulting workflow that takes a client from AI adoption gap assessment through 
 
 | Resource | Location | Contains |
 |----------|----------|----------|
+| Operating guide | `operating-guide.md` | Start steps, per-stage inputs, checkpoints, audits, and re-run rules |
+| Data handling | `data-handling.md` | Client confidentiality, storage, and secret-handling rules |
 | Engagement intake | `engagement-intake/CONTEXT.md` | Intake checklist, discovery-call notes template, and client materials folder |
 | Client context | `client-context/CONTEXT.md` | Client profile, compliance profile, baseline metrics and success targets |
 | Industry playbook library | `shared/industry-playbook/CONTEXT.md` | Eight industry files with barriers, root causes, compliance controls, benchmarks |

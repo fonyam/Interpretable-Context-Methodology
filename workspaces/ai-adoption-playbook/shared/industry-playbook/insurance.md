@@ -2,6 +2,7 @@
 
 Status: researched (2026-12-30)
 Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -37,24 +38,24 @@ Regulated industry: yes. Insurance is regulated primarily by state insurance dep
 
 ## Benchmarks and Metrics
 
-- **NAIC line-of-business surveys.** 84% of 93 surveyed health insurers currently use AI or machine learning, and 92% use, plan to use, or plan to explore it; earlier surveys found 88% of auto, 70% of homeowners, and 58% of life insurers use, plan to use, or plan to explore AI (different years and definitions).
-- **Geneva Association (2026).** About 60% of 53 surveyed insurers have implemented agentic AI in production or are scaling it; two-thirds of adopters report positive returns, and 71% keep systems at or below semi-autonomous human-approved checkpoints.
-- **Sapiens North American Insurance AI Maturity Index (2026).** 47% of North American insurers have AI in production across core business processes; 84% consider agentic AI important, but only 16% have adopted it.
-- **Census BTOS and Adacta (2026).** 33.3% of U.S. insurance carriers and agencies used AI, versus 24.7% of all businesses; in Europe, only 17% of insurers report high or very high claims automation and 26% use or pilot generative AI in claims.
+- **NAIC line-of-business surveys (as of 2026; earlier survey years noted in source).** 84% of 93 surveyed health insurers currently use AI or machine learning, and 92% use, plan to use, or plan to explore it; earlier surveys found 88% of auto, 70% of homeowners, and 58% of life insurers use, plan to use, or plan to explore AI (different years and definitions).
+- **Geneva Association (as of 2026-12).** About 60% of 53 surveyed insurers have implemented agentic AI in production or are scaling it; two-thirds of adopters report positive returns, and 71% keep systems at or below semi-autonomous human-approved checkpoints.
+- **Sapiens North American Insurance AI Maturity Index (as of 2026).** 47% of North American insurers have AI in production across core business processes; 84% consider agentic AI important, but only 16% have adopted it.
+- **U.S. Census BTOS and Adacta (as of 2026-12).** 33.3% of U.S. insurance carriers and agencies used AI, versus 24.7% of all businesses; in Europe, only 17% of insurers report high or very high claims automation and 26% use or pilot generative AI in claims.
 
 ## Sources
 
-- NAIC Model Bulletin: Use of Artificial Intelligence Systems by Insurers, National Association of Insurance Commissioners, https://content.naic.org/sites/default/files/inline-files/2023-12-4%20Model%20Bulletin_Adopted_0.pdf (accessed 2026-12-30)
-- NAIC Members Approve Model Bulletin on Use of AI by Insurers, National Association of Insurance Commissioners, https://content.naic.org/article/naic-members-approve-model-bulletin-use-ai-insurers (accessed 2026-12-30)
-- Implementation of NAIC Model Bulletin: Use of Artificial Intelligence Systems by Insurers, National Association of Insurance Commissioners, https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf (accessed 2026-12-30)
-- Artificial Intelligence topic page, National Association of Insurance Commissioners, https://content.naic.org/cipr-topics/artificial-intelligence (accessed 2026-12-30)
-- NAIC Survey Reveals Majority of Health Insurers Embrace AI, National Association of Insurance Commissioners, https://content.naic.org/article/naic-survey-reveals-majority-health-insurers-embrace-ai (accessed 2026-12-30)
-- Navigating Agentic AI Adoption in Insurance, Geneva Association, https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance (accessed 2026-12-30)
-- State of Claims Automation 2026, Adacta, https://resources.adacta-fintech.com/state-of-claims-automation-market-study-2026 (accessed 2026-12-30)
-- Sapiens Unveils 2026 North American Insurance AI Maturity Index, Sapiens, https://sapiens.com/newsroom/sapiens-unveils-2026-north-american-insurance-ai-maturity-index-revealing-gaps-in-adoption-and-governance (accessed 2026-12-30)
-- State of AI in insurance, Blits, https://www.blits.ai/ai-use-cases/state-of-ai-use-cases/insurance (accessed 2026-12-30)
-- How insurers drive revenue by deploying AI with intent, Accenture, https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy26/q4/An-AI-Future-For-Insurance-FY26-TL-Report.pdf (accessed 2026-12-30)
-- Business Associates, U.S. Department of Health and Human Services, https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html (accessed 2026-12-30)
-- AI Act Annex III, EU AI Act Service Desk, https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3 (accessed 2026-12-30)
-- Are there restrictions on the use of automated decision-making?, European Commission, https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals/are-there-restrictions-use-automated-decision-making_en (accessed 2026-12-30)
-- Business Trends and Outlook Survey, U.S. Census Bureau, https://www.census.gov/hfp/btos/data_downloads (accessed 2026-12-30)
+- [P] NAIC Model Bulletin: Use of Artificial Intelligence Systems by Insurers, National Association of Insurance Commissioners, https://content.naic.org/sites/default/files/inline-files/2023-12-4%20Model%20Bulletin_Adopted_0.pdf (accessed 2026-12-30)
+- [P] NAIC Members Approve Model Bulletin on Use of AI by Insurers, National Association of Insurance Commissioners, https://content.naic.org/article/naic-members-approve-model-bulletin-use-ai-insurers (accessed 2026-12-30)
+- [P] Implementation of NAIC Model Bulletin: Use of Artificial Intelligence Systems by Insurers, National Association of Insurance Commissioners, https://content.naic.org/sites/default/files/legal-adoption-map-ai-model-bulletin.pdf (accessed 2026-12-30)
+- [P] Artificial Intelligence topic page, National Association of Insurance Commissioners, https://content.naic.org/cipr-topics/artificial-intelligence (accessed 2026-12-30)
+- [P] NAIC Survey Reveals Majority of Health Insurers Embrace AI, National Association of Insurance Commissioners, https://content.naic.org/article/naic-survey-reveals-majority-health-insurers-embrace-ai (accessed 2026-12-30)
+- [P] Navigating Agentic AI Adoption in Insurance, Geneva Association, https://www.genevaassociation.org/publication/digital-ai-transformation/navigating-agentic-ai-adoption-insurance (accessed 2026-12-30)
+- [P] State of Claims Automation 2026, Adacta, https://resources.adacta-fintech.com/state-of-claims-automation-market-study-2026 (accessed 2026-12-30)
+- [P] Sapiens Unveils 2026 North American Insurance AI Maturity Index, Sapiens, https://sapiens.com/newsroom/sapiens-unveils-2026-north-american-insurance-ai-maturity-index-revealing-gaps-in-adoption-and-governance (accessed 2026-12-30)
+- [P] State of AI in insurance, Blits, https://www.blits.ai/ai-use-cases/state-of-ai-use-cases/insurance (accessed 2026-12-30)
+- [S] How insurers drive revenue by deploying AI with intent, Accenture, https://www.accenture.com/content/dam/accenture/final/accenture-com/document-fy26/q4/An-AI-Future-For-Insurance-FY26-TL-Report.pdf (accessed 2026-12-30)
+- [P] Business Associates, U.S. Department of Health and Human Services, https://www.hhs.gov/hipaa/for-professionals/privacy/guidance/business-associates/index.html (accessed 2026-12-30)
+- [P] AI Act Annex III, EU AI Act Service Desk, https://ai-act-service-desk.ec.europa.eu/en/ai-act/annex-3 (accessed 2026-12-30)
+- [P] Are there restrictions on the use of automated decision-making?, European Commission, https://commission.europa.eu/law/law-topic/data-protection/information-business-and-organisations/dealing-requests-individuals/are-there-restrictions-use-automated-decision-making_en (accessed 2026-12-30)
+- [P] Business Trends and Outlook Survey, U.S. Census Bureau, https://www.census.gov/hfp/btos/data_downloads (accessed 2026-12-30)

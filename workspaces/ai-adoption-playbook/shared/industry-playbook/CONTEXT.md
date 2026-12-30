@@ -25,10 +25,10 @@ One file per target industry: adoption barriers, root causes, intervention patte
 3. If the industry is not one of the eight, use `services.md` as the generic baseline, run `../../skills/research/SKILL.md` for sector-specific barriers and compliance controls, and record the playbook gap in the Stage 01 output.
 4. If a section is still a stub, run the research skill to populate it from the seed sources and primary research.
 5. Keep one file per industry; no facts duplicated across industry files.
-6. Review each file on the cadence in `research-sources.md`, recheck links and sources, and update its `Last reviewed` date.
+6. Review each file on the cadence in `research-sources.md`, recheck links and sources, verify `[P]` or `[S]` tags and benchmark `as of` dates, and update its `Last reviewed` date.
 
 ## Outputs
 
 | Artifact | Location | Format |
 |----------|----------|--------|
-| Industry playbook file | `shared/industry-playbook/<industry>.md` | Markdown with five standard sections, `Last reviewed` date, and sources |
+| Industry playbook file | `shared/industry-playbook/<industry>.md` | Markdown with five standard sections, `Last reviewed` date, benchmark `as of` dates, and tagged sources |

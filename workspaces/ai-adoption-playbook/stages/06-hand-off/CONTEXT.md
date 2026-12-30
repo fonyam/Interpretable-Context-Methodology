@@ -26,14 +26,15 @@ Transfer ownership, documentation, training, and the tailored playbook to the cl
 2. Verify the handoff checklist is complete.
 3. Run `../../shared/methodology-quality-standards/quality-bar-audit-checklist.md` and record any exception before client delivery.
 4. Verify `../../shared/methodology-quality-standards/review-gates.md`: G6 sign-off is recorded and prior gates are signed off or have a documented exception.
-5. Transfer ownership and assets to the client and record receipt.
-6. Run the audit, then write the Client AI Workflow Playbook & Handoff Pack to `output/`.
+5. Confirm benefits realization: compare Stage 05 post-launch metrics with the Stage 01 baseline and targets; record gaps, owners, and next steps in the improvement backlog.
+6. Transfer ownership and assets to the client and record receipt.
+7. Run the audit, then write the Client AI Workflow Playbook & Handoff Pack to `output/`.
 
 ## Checkpoints
 
 | After Step | Agent Presents | Human Decides |
 |------------|---------------|---------------|
-| 5 | Draft ownership matrix, asset transfer register, and quality/review-gate status | Confirm ownership assignments, transfer completion, and final delivery readiness |
+| 6 | Draft ownership matrix, asset transfer register, quality/review-gate status, and benefits-realization summary | Confirm ownership assignments, transfer completion, and final delivery readiness |
 
 ## Audit
 
@@ -41,6 +42,7 @@ Transfer ownership, documentation, training, and the tailored playbook to the cl
 |-------|---------------|
 | Quality bar | Quality-bar audit checklist is complete with no unresolved items or documented exceptions |
 | Review gate | G6 is signed off and prior stage gates are signed off or have a documented exception |
+| Benefits realization | Post-launch metrics are compared consistently with Stage 01 baseline; unmet targets have a gap, owner, and next step |
 | Transfer completeness | Every build asset and integration account appears in the transfer register |
 | Ownership assigned | Every workflow, tool, and maintenance task has a named client owner |
 | Prior evidence linked | Playbook references assessment baseline, design spec, QA report, and deployment pack |

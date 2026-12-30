@@ -2,6 +2,7 @@
 
 Status: researched (2026-12-30)
 Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -38,29 +39,29 @@ Regulated industry: yes, heavily.
 
 ## Benchmarks and Metrics
 
-- **Physician adoption:** 81% of U.S. physicians reported awareness or use of AI in 2026; 72% named at least one specific use case, up from 38% in 2023, with 2.3 use cases on average.
-- **Scaling gap:** 32% of pharma and medtech leaders had taken steps to scale generative AI; only 5% reported it as a competitive differentiator generating consistent value.
-- **Data readiness:** 70% of biopharma respondents found AI data access difficult; 32% were highly confident in using scientific data for AI.
-- **Deployment vs success:** 90% of health systems reported at least partial imaging AI deployment, but only 38% reported high success in sepsis or risk-stratification use cases.
+- **Physician adoption - AMA 2026 survey (as of 2026):** 81% of U.S. physicians reported awareness or use of AI; 72% named at least one specific use case, up from 38% in 2023, with 2.3 use cases on average.
+- **Scaling gap - McKinsey (as of 2026):** 32% of pharma and medtech leaders had taken steps to scale generative AI; only 5% reported it as a competitive differentiator generating consistent value.
+- **Data readiness - Zifo (as of 2026):** 70% of biopharma respondents found AI data access difficult; 32% were highly confident in using scientific data for AI.
+- **Deployment vs success - JAMIA (as of 2025):** 90% of health systems reported at least partial imaging AI deployment, but only 38% reported high success in sepsis or risk-stratification use cases.
 
 ## Sources
 
-- 2026 Physician Survey on Augmented Intelligence, American Medical Association, https://www.ama-assn.org/sites/ama-assn.org/files/2026-03/physician-ai-sentiment-report_0.pdf (accessed 2026-12-30)
-- AMA: AI usage among doctors doubles as confidence in technology grows, American Medical Association, https://www.ama-assn.org/press-center/ama-press-releases/ama-ai-usage-among-doctors-doubles-confidence-technology-grows (accessed 2026-12-30)
-- Adoption of artificial intelligence in healthcare: survey of health system priorities, successes, and challenges, JAMIA, https://academic.oup.com/jamia/article/32/7/1093/8125015 (accessed 2026-12-30)
-- Barrier check study: why predictive machine learning struggles to reach the operating room, BMJ Health & Care Informatics, https://informatics.bmj.com/content/33/1/e101910.full (accessed 2026-12-30)
-- Snapshot of UK physicians: Artificial intelligence in healthcare, Royal College of Physicians, http://rcp.ac.uk/our-policy-and-campaigns/policy-documents/snapshot-of-uk-physicians-artificial-intelligence-in-healthcare (accessed 2026-12-30)
-- New frontiers: how AI is transforming the life sciences industry, White & Case, https://whitecase.com/insight-our-thinking/new-frontiers-how-ai-is-transforming-the-life-sciences-industry/key-findings (accessed 2026-12-30)
-- Zifo's Global Survey Reveals Early Momentum for AI in Biopharma, But Data Readiness Remains Key Hurdle, Zifo, https://zifo.com/news/zifos-global-survey-reveals-early-momentum-for-ai-in-biopharma-but-data-readiness-remains-key-hurdle (accessed 2026-12-30)
-- Scaling gen AI in the life sciences industry, McKinsey & Company, https://www.mckinsey.com/industries/life-sciences/our-insights/scaling-gen-ai-in-the-life-sciences-industry (accessed 2026-12-30)
-- Ambient artificial intelligence scribes: utilization and impact on documentation time, JAMIA, https://academic.oup.com/jamia/article/32/2/381/7926614 (accessed 2026-12-30)
-- A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being, NEJM AI, https://ai.nejm.org/doi/full/10.1056/AIoa2500945 (accessed 2026-12-30)
-- Real-time surveillance system for patient deterioration: a pragmatic cluster-randomized controlled trial, Nature Medicine, https://www.nature.com/articles/s41591-025-03609-7 (accessed 2026-12-30)
-- Real-world validation of a multimodal LLM-powered pipeline for high-accuracy clinical trial patient matching, Communications Medicine, https://www.nature.com/articles/s43856-025-01256-0 (accessed 2026-12-30)
-- Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products (draft), U.S. Food and Drug Administration, https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological (accessed 2026-12-30)
-- Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, U.S. Food and Drug Administration, https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence (accessed 2026-12-30)
-- Good Machine Learning Practice for Medical Device Development: Guiding Principles, U.S. Food and Drug Administration, https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles (accessed 2026-12-30)
-- HIPAA Security Rule To Strengthen the Cybersecurity of Electronic Protected Health Information (proposed rule), HHS / Federal Register, https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information (accessed 2026-12-30)
-- Summary of the HIPAA Privacy Rule, U.S. Department of Health and Human Services, https://hhs.gov/hipaa/for-professionals/privacy/laws-regulations (accessed 2026-12-30)
-- Rules for trustworthy artificial intelligence in the EU, European Commission / EUR-Lex, https://eur-lex.europa.eu/EN/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html (accessed 2026-12-30)
-- Regulation (EU) 2016/679 (General Data Protection Regulation), EUR-Lex, https://eur-lex.europa.eu/eli/reg/2016/679/oj (accessed 2026-12-30)
+- [P] 2026 Physician Survey on Augmented Intelligence, American Medical Association, https://www.ama-assn.org/sites/ama-assn.org/files/2026-03/physician-ai-sentiment-report_0.pdf (accessed 2026-12-30)
+- [P] AMA: AI usage among doctors doubles as confidence in technology grows, American Medical Association, https://www.ama-assn.org/press-center/ama-press-releases/ama-ai-usage-among-doctors-doubles-confidence-technology-grows (accessed 2026-12-30)
+- [P] Adoption of artificial intelligence in healthcare: survey of health system priorities, successes, and challenges, JAMIA, https://academic.oup.com/jamia/article/32/7/1093/8125015 (accessed 2026-12-30)
+- [P] Barrier check study: why predictive machine learning struggles to reach the operating room, BMJ Health & Care Informatics, https://informatics.bmj.com/content/33/1/e101910.full (accessed 2026-12-30)
+- [P] Snapshot of UK physicians: Artificial intelligence in healthcare, Royal College of Physicians, http://rcp.ac.uk/our-policy-and-campaigns/policy-documents/snapshot-of-uk-physicians-artificial-intelligence-in-healthcare (accessed 2026-12-30)
+- [S] New frontiers: how AI is transforming the life sciences industry, White & Case, https://whitecase.com/insight-our-thinking/new-frontiers-how-ai-is-transforming-the-life-sciences-industry/key-findings (accessed 2026-12-30)
+- [P] Zifo's Global Survey Reveals Early Momentum for AI in Biopharma, But Data Readiness Remains Key Hurdle, Zifo, https://zifo.com/news/zifos-global-survey-reveals-early-momentum-for-ai-in-biopharma-but-data-readiness-remains-key-hurdle (accessed 2026-12-30)
+- [P] Scaling gen AI in the life sciences industry, McKinsey & Company, https://www.mckinsey.com/industries/life-sciences/our-insights/scaling-gen-ai-in-the-life-sciences-industry (accessed 2026-12-30)
+- [P] Ambient artificial intelligence scribes: utilization and impact on documentation time, JAMIA, https://academic.oup.com/jamia/article/32/2/381/7926614 (accessed 2026-12-30)
+- [P] A Pragmatic Randomized Controlled Trial of Ambient Artificial Intelligence to Improve Health Practitioner Well-Being, NEJM AI, https://ai.nejm.org/doi/full/10.1056/AIoa2500945 (accessed 2026-12-30)
+- [P] Real-time surveillance system for patient deterioration: a pragmatic cluster-randomized controlled trial, Nature Medicine, https://www.nature.com/articles/s41591-025-03609-7 (accessed 2026-12-30)
+- [P] Real-world validation of a multimodal LLM-powered pipeline for high-accuracy clinical trial patient matching, Communications Medicine, https://www.nature.com/articles/s43856-025-01256-0 (accessed 2026-12-30)
+- [P] Considerations for the Use of Artificial Intelligence To Support Regulatory Decision-Making for Drug and Biological Products (draft), U.S. Food and Drug Administration, https://www.fda.gov/regulatory-information/search-fda-guidance-documents/considerations-use-artificial-intelligence-support-regulatory-decision-making-drug-and-biological (accessed 2026-12-30)
+- [P] Marketing Submission Recommendations for a Predetermined Change Control Plan for Artificial Intelligence-Enabled Device Software Functions, U.S. Food and Drug Administration, https://www.fda.gov/regulatory-information/search-fda-guidance-documents/marketing-submission-recommendations-predetermined-change-control-plan-artificial-intelligence (accessed 2026-12-30)
+- [P] Good Machine Learning Practice for Medical Device Development: Guiding Principles, U.S. Food and Drug Administration, https://www.fda.gov/medical-devices/artificial-intelligence-enabled-medical-devices/good-machine-learning-practice-medical-device-development-guiding-principles (accessed 2026-12-30)
+- [P] HIPAA Security Rule To Strengthen the Cybersecurity of Electronic Protected Health Information (proposed rule), HHS / Federal Register, https://www.federalregister.gov/documents/2025/01/06/2024-30983/hipaa-security-rule-to-strengthen-the-cybersecurity-of-electronic-protected-health-information (accessed 2026-12-30)
+- [P] Summary of the HIPAA Privacy Rule, U.S. Department of Health and Human Services, https://hhs.gov/hipaa/for-professionals/privacy/laws-regulations (accessed 2026-12-30)
+- [P] Rules for trustworthy artificial intelligence in the EU, European Commission / EUR-Lex, https://eur-lex.europa.eu/EN/legal-content/summary/rules-for-trustworthy-artificial-intelligence-in-the-eu.html (accessed 2026-12-30)
+- [P] Regulation (EU) 2016/679 (General Data Protection Regulation), EUR-Lex, https://eur-lex.europa.eu/eli/reg/2016/679/oj (accessed 2026-12-30)

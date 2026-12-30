@@ -8,6 +8,8 @@ A replicable consultancy process for closing client AI adoption gaps through ind
 ai-adoption-playbook/
 |-- CLAUDE.md              (you are here)
 |-- CONTEXT.md             (start here for task routing)
+|-- operating-guide.md     (how to start, run, audit, and re-run an engagement)
+|-- data-handling.md       (client data and secret handling rules)
 |-- setup/                 (onboarding questionnaire)
 |-- engagement-intake/     (intake checklist, discovery-call notes, client materials)
 |-- client-context/        (client profile, compliance, metrics)
@@ -48,6 +50,8 @@ This workspace tree is the pristine template. Do not run a client engagement in 
 
 | Task | Go To |
 |------|-------|
+| Run an engagement end to end | `operating-guide.md` |
+| Handle client data and secrets | `data-handling.md` |
 | Start a new engagement | Copy workspace to `engagements/<client-slug>/`, then `setup/questionnaire.md` and `engagement-intake/CONTEXT.md` |
 | Run an adoption assessment | `stages/01-assess/CONTEXT.md` |
 | Design the AI workflow solution | `stages/02-design/CONTEXT.md` |
@@ -69,7 +73,7 @@ This workspace tree is the pristine template. Do not run a client engagement in 
 | Deploy a build | `stages/05-implement/CONTEXT.md`, QA report, build package | Discovery and design references |
 | Hand off to client | `stages/06-hand-off/CONTEXT.md`, all prior stage outputs | Support references |
 | Run ongoing support | `stages/07-support/CONTEXT.md`, handoff pack, live metrics | Earlier build internals unless needed |
-| Onboard a new client | `client-context/CONTEXT.md`, `setup/questionnaire.md`, `engagement-intake/CONTEXT.md` | Stage outputs from other clients |
+| Onboard a new client | `operating-guide.md`, `data-handling.md`, `client-context/CONTEXT.md`, `setup/questionnaire.md`, `engagement-intake/CONTEXT.md` | Stage outputs from other clients |
 
 ## Stage Handoffs
 

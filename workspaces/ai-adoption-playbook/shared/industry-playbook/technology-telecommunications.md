@@ -2,6 +2,7 @@
 
 Status: researched (2026-12-30)
 Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -38,21 +39,21 @@ Regulated industry, unevenly. Telecommunications is heavily regulated for networ
 
 ## Benchmarks and Metrics
 
-- **39.7%** of Information-sector U.S. businesses used AI in any business function as of May 3, 2026, versus **19.8%** nationally (U.S. Census Bureau, BTOS).
-- **88%** of Americas telco CIOs cite difficulty migrating from closed legacy systems; **47%** cite governance as the top AI adoption barrier (TM Forum, 2026; Americas n=31, directional).
-- **15% to 20%** of operator AI deployments have an external revenue focus; the rest are primarily internal cost and efficiency plays (GSMA Intelligence, 2026; 700 operators).
-- **Track:** AI-attributable revenue per deployment, time-to-market for new services, OSS/BSS integration cycle time, incident rate and mean time to resolve, and human-override rate on AI-assisted decisions.
+- **U.S. AI adoption - U.S. Census Bureau BTOS (as of 2026-05-03):** 39.7% of Information-sector U.S. businesses used AI in any business function, versus 19.8% nationally.
+- **Telco AI barriers - TM Forum (as of 2026; Americas n=31, directional):** 88% of Americas telco CIOs cite difficulty migrating from closed legacy systems; 47% cite governance as the top AI adoption barrier.
+- **Telco AI monetisation - GSMA Intelligence (as of 2026; 700 operators):** 15% to 20% of operator AI deployments have an external revenue focus; the rest are primarily internal cost and efficiency plays.
+- **Metrics to track:** AI-attributable revenue per deployment, time-to-market for new services, OSS/BSS integration cycle time, incident rate and mean time to resolve, and human-override rate on AI-assisted decisions.
 
 ## Sources
 
-- Innovate Americas 2026: Legacy IT is blocking Americas telcos from turning AI into growth, TM Forum, https://tmforum.org/news-insight/newsroom/legacy-it-is-blocking-americas-telcos-from-turning-ai-into-growth (accessed 2026-12-30)
-- Charting AI Monetisation: The Telco Landscape Report 2026, GSMA Intelligence, https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2026/01/AI4I_AI_Monetisation_Models.pdf (accessed 2026-12-30)
-- Large Firms With at Least 20 Employees Biggest AI Users, U.S. Census Bureau, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html (accessed 2026-12-30)
-- AI Act, European Commission, https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (accessed 2026-12-30)
-- NIS2 Directive: securing network and information systems, European Commission, https://digital-strategy.ec.europa.eu/en/policies/nis2-directive (accessed 2026-12-30)
-- Declaratory Ruling, FCC 24-17, Federal Communications Commission, https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf (accessed 2026-12-30)
-- California Consumer Privacy Act (CCPA), California Attorney General, https://oag.ca.gov/privacy/ccpa (accessed 2026-12-30)
-- Guidance Regarding Enforcement of License Requirements for Advanced Computing Items, Bureau of Industry and Security, https://bis.gov/media/documents/bis-guidance-may-31-2026.pdf (accessed 2026-12-30)
-- Copyright and Artificial Intelligence, U.S. Copyright Office, https://www.copyright.gov/ai/ (accessed 2026-12-30)
-- Regulation (EU) 2016/679 (GDPR), European Commission / EUR-Lex, https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng (accessed 2026-12-30)
-- Open Digital Architecture (ODA), TM Forum, https://www.tmforum.org/oda/about-oda (accessed 2026-12-30)
+- [P] Innovate Americas 2026: Legacy IT is blocking Americas telcos from turning AI into growth, TM Forum, https://tmforum.org/news-insight/newsroom/legacy-it-is-blocking-americas-telcos-from-turning-ai-into-growth (accessed 2026-12-30)
+- [P] Charting AI Monetisation: The Telco Landscape Report 2026, GSMA Intelligence, https://www.gsma.com/solutions-and-impact/connectivity-for-good/external-affairs/wp-content/uploads/2026/01/AI4I_AI_Monetisation_Models.pdf (accessed 2026-12-30)
+- [P] Large Firms With at Least 20 Employees Biggest AI Users, U.S. Census Bureau, https://www.census.gov/library/stories/2026/05/ai-use-businesses.html (accessed 2026-12-30)
+- [P] AI Act, European Commission, https://digital-strategy.ec.europa.eu/en/policies/regulatory-framework-ai (accessed 2026-12-30)
+- [P] NIS2 Directive: securing network and information systems, European Commission, https://digital-strategy.ec.europa.eu/en/policies/nis2-directive (accessed 2026-12-30)
+- [P] Declaratory Ruling, FCC 24-17, Federal Communications Commission, https://docs.fcc.gov/public/attachments/FCC-24-17A1.pdf (accessed 2026-12-30)
+- [P] California Consumer Privacy Act (CCPA), California Attorney General, https://oag.ca.gov/privacy/ccpa (accessed 2026-12-30)
+- [P] Guidance Regarding Enforcement of License Requirements for Advanced Computing Items, Bureau of Industry and Security, https://bis.gov/media/documents/bis-guidance-may-31-2026.pdf (accessed 2026-12-30)
+- [P] Copyright and Artificial Intelligence, U.S. Copyright Office, https://www.copyright.gov/ai/ (accessed 2026-12-30)
+- [P] Regulation (EU) 2016/679 (GDPR), European Commission / EUR-Lex, https://eur-lex.europa.eu/eli/reg/2016/679/oj/eng (accessed 2026-12-30)
+- [P] Open Digital Architecture (ODA), TM Forum, https://www.tmforum.org/oda/about-oda (accessed 2026-12-30)

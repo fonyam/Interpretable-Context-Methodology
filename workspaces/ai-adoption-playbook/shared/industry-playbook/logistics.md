@@ -2,6 +2,7 @@
 
 Status: researched (2026-12-30)
 Last reviewed: 2026-12-30
+Source tags: [P] primary, [S] secondary. See research-sources.md.
 
 ## Adoption Barriers
 
@@ -38,22 +39,22 @@ Regulated but not AI-specific: obligations follow the activity and mode, coverin
 
 ## Benchmarks and Metrics
 
-- **BCG and Alpega (2026).** Only about 1 in 10 logistics service providers scaled AI across core operations; 13% report measurable value; core scaling is 31% in APAC, 14% in North America, and 6% in Europe; over 40% of shippers factor AI capability into provider selection.
-- **The Loadstar (2026).** 22.2% have tangibly deployed AI at scale, 34.6% have limited production use, 12.4% have not started, and 62.8% cannot tell if AI is working.
-- **Transporeon (2026).** 44% of shippers use AI in transport planning and optimization; 42% of carriers use it for pricing or lane optimization and 39% for real-time tracking.
-- **McKinsey State of AI 2026.** Nearly 9 in 10 organizations use AI regularly, 37% attribute any EBIT impact, and only 6% qualify as high performers.
+- **BCG and Alpega (as of 2026-03).** Only about 1 in 10 logistics service providers scaled AI across core operations; 13% report measurable value; core scaling is 31% in APAC, 14% in North America, and 6% in Europe; over 40% of shippers factor AI capability into provider selection.
+- **The Loadstar (as of 2026).** 22.2% have tangibly deployed AI at scale, 34.6% have limited production use, 12.4% have not started, and 62.8% cannot tell if AI is working.
+- **Transporeon (as of 2025-12).** 44% of shippers use AI in transport planning and optimization; 42% of carriers use it for pricing or lane optimization and 39% for real-time tracking.
+- **McKinsey State of AI (as of 2026-08).** Nearly 9 in 10 organizations use AI regularly, 37% attribute any EBIT impact, and only 6% qualify as high performers.
 
 ## Sources
 
-- AI Expectations Rise in Logistics, but Scaled Adoption Remains Limited, BCG and Alpega, March 27, 2026, https://www.bcg.com/press/27march2026-ai-expectations-rise-in-logistics-scaled-adoption-remains-limited (accessed 2026-12-30)
-- The State of AI in Supply Chain 2026, The Loadstar, 2026, https://20291679.fs1.hubspotusercontent-na1.net/hubfs/20291679/The_State_of_AI_in_Supply%20Chain_2026.pdf (accessed 2026-12-30)
-- State of AI, ML, and Agentic AI Adoption in Logistics, ORTEC, November 2025, https://ortec.com/resources/insights/state-of-agentic-ai-and-machine-learning-in-logistics (accessed 2026-12-30)
-- Transportation Pulse Report 2026, Transporeon, December 2025, https://transporeon.com/en/company/press/transportation-pulse-report-2026 (accessed 2026-12-30)
-- Descartes' 9th Annual Global Transportation Management Benchmark Survey, Descartes, September 15, 2025, https://descartes.com/resources/news/descartes-9th-annual-study-finds-transportation-management-reaches-record-strategic (accessed 2026-12-30)
-- Reasonable Care, U.S. Customs and Border Protection, https://www.cbp.gov/sites/default/files/assets/documents/2020-Feb/icprescare2017revision.pdf (accessed 2026-12-30)
-- Summary of Hours of Service Regulations, FMCSA, https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations (accessed 2026-12-30)
-- 49 CFR 172.704: Training requirements, PHMSA, https://www.phmsa.dot.gov/regulations/title49/section/172704 (accessed 2026-12-30)
-- OFAC Compliance Communique: Sanctions Compliance Guidance for the Maritime Shipping Industry, OFAC, October 31, 2024, https://ofac.treasury.gov/media/933556/download (accessed 2026-12-30)
-- Cybersecurity of network and information systems, EUR-Lex, https://eur-lex.europa.eu/EN/legal-content/summary/cybersecurity-of-network-and-information-systems.html (accessed 2026-12-30)
-- C-TPAT Minimum Security Criteria, U.S. Customs and Border Protection, https://www.cbp.gov/border-security/ports-entry/cargo-security/ctpat-customs-trade-partnership-against-terrorism/apply/security-criteria (accessed 2026-12-30)
-- The state of AI in 2026: On the road to ROI, McKinsey & Company, August 2026, https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai (accessed 2026-12-30)
+- [P] AI Expectations Rise in Logistics, but Scaled Adoption Remains Limited, BCG and Alpega, March 27, 2026, https://www.bcg.com/press/27march2026-ai-expectations-rise-in-logistics-scaled-adoption-remains-limited (accessed 2026-12-30)
+- [P] The State of AI in Supply Chain 2026, The Loadstar, 2026, https://20291679.fs1.hubspotusercontent-na1.net/hubfs/20291679/The_State_of_AI_in_Supply%20Chain_2026.pdf (accessed 2026-12-30)
+- [P] State of AI, ML, and Agentic AI Adoption in Logistics, ORTEC, November 2025, https://ortec.com/resources/insights/state-of-agentic-ai-and-machine-learning-in-logistics (accessed 2026-12-30)
+- [P] Transportation Pulse Report 2026, Transporeon, December 2025, https://transporeon.com/en/company/press/transportation-pulse-report-2026 (accessed 2026-12-30)
+- [P] Descartes' 9th Annual Global Transportation Management Benchmark Survey, Descartes, September 15, 2025, https://descartes.com/resources/news/descartes-9th-annual-study-finds-transportation-management-reaches-record-strategic (accessed 2026-12-30)
+- [P] Reasonable Care, U.S. Customs and Border Protection, https://www.cbp.gov/sites/default/files/assets/documents/2020-Feb/icprescare2017revision.pdf (accessed 2026-12-30)
+- [P] Summary of Hours of Service Regulations, FMCSA, https://www.fmcsa.dot.gov/regulations/hours-service/summary-hours-service-regulations (accessed 2026-12-30)
+- [P] 49 CFR 172.704: Training requirements, PHMSA, https://www.phmsa.dot.gov/regulations/title49/section/172704 (accessed 2026-12-30)
+- [P] OFAC Compliance Communique: Sanctions Compliance Guidance for the Maritime Shipping Industry, OFAC, October 31, 2024, https://ofac.treasury.gov/media/933556/download (accessed 2026-12-30)
+- [P] Cybersecurity of network and information systems, EUR-Lex, https://eur-lex.europa.eu/EN/legal-content/summary/cybersecurity-of-network-and-information-systems.html (accessed 2026-12-30)
+- [P] C-TPAT Minimum Security Criteria, U.S. Customs and Border Protection, https://www.cbp.gov/border-security/ports-entry/cargo-security/ctpat-customs-trade-partnership-against-terrorism/apply/security-criteria (accessed 2026-12-30)
+- [P] The state of AI in 2026: On the road to ROI, McKinsey & Company, August 2026, https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai (accessed 2026-12-30)
