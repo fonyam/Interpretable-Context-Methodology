@@ -25,7 +25,7 @@ Consulting workflow that takes a client from AI adoption gap assessment through 
 | Data handling | `data-handling.md` | Client confidentiality, storage, and secret-handling rules |
 | Engagement intake | `engagement-intake/CONTEXT.md` | Intake checklist, discovery-call notes template, and client materials folder |
 | Client context | `client-context/CONTEXT.md` | Client profile, compliance profile, baseline metrics and success targets |
-| Industry playbook library | `shared/industry-playbook/CONTEXT.md` | Eight industry files with barriers, root causes, compliance controls, benchmarks |
+| Industry playbook library | `shared/industry-playbook/CONTEXT.md` | Nine industry files with barriers, root causes, compliance controls, benchmarks, plus a technology-distribution companion reference |
 | Methodology & quality standards | `shared/methodology-quality-standards/CONTEXT.md` | Deliverable templates, quality bar, review gates, value framework |
 | Tool & model catalog | `shared/tool-model-catalog/CONTEXT.md` | Approved stack, selection criteria, model and automation guidance |
 | Reusable templates | `shared/reusable-templates/CONTEXT.md` | SOP, runbook, dashboard spec, quarterly optimization review templates |
