@@ -16,9 +16,9 @@ Ask these questions all at once. The user should be able to answer everything in
 - Placeholder: `{{INDUSTRY}}`
 - Files: `client-context/client-profile.md`, `shared/methodology-quality-standards/adoption-gap-readiness-report-template.md`, `shared/methodology-quality-standards/ai-workflow-design-spec-template.md`, `shared/methodology-quality-standards/client-ai-workflow-playbook-template.md`, `stages/01-assess/references/preliminary-snapshot-format.md`
 - Type: selection
-- Options: technology & telecommunications, finance, healthcare & pharma, retail & e-commerce, insurance, manufacturing, logistics, services
+- Options: technology & telecommunications, finance, healthcare & pharma, retail & e-commerce, insurance, manufacturing, logistics, distribution & wholesale, services
 - Default: services
-- Note: Map the answer to the industry playbook file: technology & telecommunications -> `technology-telecommunications.md`; finance -> `finance.md`; healthcare & pharma -> `healthcare-pharma.md`; retail & e-commerce -> `retail-ecommerce.md`; insurance -> `insurance.md`; manufacturing -> `manufacturing.md`; logistics -> `logistics.md`; services -> `services.md`. For any other industry, use `services.md` as the generic baseline, run the research skill for sector-specific barriers and compliance controls, and record the playbook gap in the Stage 01 output.
+- Note: Map the answer to the industry playbook file: technology & telecommunications -> `technology-telecommunications.md`; finance -> `finance.md`; healthcare & pharma -> `healthcare-pharma.md`; retail & e-commerce -> `retail-ecommerce.md`; insurance -> `insurance.md`; manufacturing -> `manufacturing.md`; logistics -> `logistics.md`; distribution & wholesale -> `distribution-wholesale.md`; services -> `services.md`. Answer distribution & wholesale for technology or electronics distributors; Stage 01 also loads the optional `references/technology-distribution-avnet.md` companion after the distribution playbook. For any other industry, use `services.md` as the generic baseline, run the research skill for sector-specific barriers and compliance controls, and record the playbook gap in the Stage 01 output.
 
 ### Q3: What process areas or business units are in scope for this engagement?
 - Placeholder: `{{ENGAGEMENT_SCOPE}}`
